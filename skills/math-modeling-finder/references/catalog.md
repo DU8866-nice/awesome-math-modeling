@@ -25,6 +25,10 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | mode | contes
 - https://github.com/zxuexingzhijie/MathAgent | stars=43 | pushed=2025-11-21 | mode=auto | contests=- | skills=-
   - 基于 Spring AI Alibaba Graph 和 Vue 的建模研究系统，多智能体加代码解释器，自动构建、求解模型并输出报告。
   - A modeling research system on Spring AI Alibaba Graph and Vue, with multiple agents and a code interpreter that build and solve models and write a report.
+- https://github.com/IvanCodesDev/OpenMathModel | stars=? | pushed=? | mode=collab | contests=- | skills=-
+  - 开源建模 Agent 工作台（Web + API + Worker），用状态机推进读题、数据准备、方案比较、代码实验、检验和论文，方案和数据两道关口由你审批，运行记录可复现；需要自己部署 PostgreSQL。
+  - An open-source modeling agent workbench (web app, API and worker) whose state machine moves through problem reading, data prep, approach comparison, code experiments, checks and the paper, with your approval at the approach and data gates and reproducible run records; you set up PostgreSQL yourself.
+  - caveat: The author notes it is still in development
 
 ## 全流程 Skill（Claude Code / Codex 等） / Full-workflow skills (Claude Code, Codex and others)
 
@@ -111,6 +115,12 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | mode | contes
 - https://github.com/smallpinksquare/mathmodel_workflow | stars=9 | pushed=2026-09-17 | mode=collab | contests=cumcm,mcm | skills=9
   - 国赛、美赛协作工作流：1 个总协调加 8 个配套 skill 和 3 个只读审查角色，每个小问固定一份总结，从建模、实现验证一直到 LaTeX 交接稿；支持 Codex、Claude Code、OpenCode，问题判断和关键取舍由你负责。
   - A collaborative CUMCM and MCM/ICM workflow with one coordinator, eight supporting skills and three read-only reviewers, a fixed summary per sub-question and a LaTeX hand-off draft; runs on Codex, Claude Code and OpenCode, and leaves problem judgment and key trade-offs to you.
+- https://github.com/Escap1ng/math-modeling-skill | stars=? | pushed=? | mode=auto | contests=cumcm,mcm,gmcm,other | skills=1
+  - 单文件 skill（一份 SKILL.md）：八个阶段从环境检查、读题、选算法、写代码一直到出 PDF 和 Word 两版论文，自评不到 85 分就返工；也可以只做算法咨询、单问代码或润色。默认按国赛规范。
+  - A single-file skill (one SKILL.md) with eight stages from environment checks, problem analysis and algorithm choice to code and a paper in both PDF and Word, reworking until its self-score reaches 85; it can also just advise on algorithms, code one question or polish a draft. Follows CUMCM rules by default.
+- https://github.com/ai-lcs/math-modeling.skill | stars=? | pushed=? | mode=- | contests=- | skills=2
+  - 从选题、数据审计、建模验证、制图到论文和提交终审的 skill，可以只做其中一段；重视样本外验证和数据泄漏，附数据画像、表格比对、图表检查和占位符扫描脚本，另带一个 Word 排版 skill。
+  - A skill covering problem choice, data audits, model validation, figures, the paper and a final submission audit, usable one step at a time; it stresses out-of-sample validation and data leakage, ships scripts for data profiling, table diffs, figure checks and placeholder scans, and adds a separate Word formatting skill.
 
 ## 专项 Skill：选题、选模型、单题型、摘要 / Focused skills: problem choice, model choice, one problem type, abstracts
 
@@ -147,6 +157,9 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | mode | contes
 - https://github.com/XiucuiGuan/shumo-expert | stars=26 | pushed=2026-09-02 | mode=guide | contests=gmcm | skills=-
   - 引导式学习：布鲁姆分层提问、苏格拉底追问、四阶段建模引导，只讲方法，不代求解、不代写代码，适合赛前训练和教学。
   - A tutor that uses layered and Socratic questioning and a four-phase modeling guide; it teaches method only and will not solve or write code for you, which suits training and teaching.
+- https://github.com/haohao6666666/MCMICM-skill | stars=? | pushed=? | mode=- | contests=mcm,other | skills=3
+  - 美赛英文论文的写作、绘图、LaTeX 排版三个 skill，依据 10 篇 O 奖论文（含 1 篇欧拉奖）的用语、配色和版面统计；附英文检查、统一配色出图和提交前检查脚本，模板同时支持美赛和亚太杯。
+  - Three skills for MCM/ICM English writing, figures and LaTeX layout, based on language, color and layout statistics from 10 Outstanding papers (one an Euler Award winner); includes an English linter, shared-palette plotting and a pre-submission checker, with templates for both MCM/ICM and APMCM.
 
 ## 研究生赛（华为杯）专用 / For the graduate contest (Huawei Cup)
 
@@ -179,6 +192,9 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | mode | contes
 - https://github.com/EmpyreanHYR/CUMCM-AI-Usage-Report | stars=36 | pushed=2025-09-01 | mode=- | contests=cumcm | skills=-
   - 国赛“AI 工具使用详情”LaTeX 模板：工具与版本、提问、回答、采纳和修改情况分框排版，附 Markdown 转 LaTeX 小工具。
   - A LaTeX template for the CUMCM AI-use report, with boxes for tool and version, prompt, answer and what was kept or changed, plus a Markdown-to-LaTeX helper.
+- https://github.com/mxbms/apmcm-manuscript-gate | stars=? | pushed=? | mode=- | contests=other | skills=1
+  - 亚太杯成稿验收 skill，规则整理自 49 篇亚太杯优秀论文：13 道闸门加 100 分制评分，核心数值、独立验证等关键门不过就不放行；附审查初始化、证据校验和 Word 排版整改脚本。作者说明它不是官方评分标准。
+  - A final-draft review skill for APMCM built from 49 APMCM award-winning papers: 13 gates and a 100-point score, where failing a critical gate such as key numbers or independent validation blocks delivery; includes scripts to set up a review, check evidence and fix Word formatting. The author notes it is not the official grading standard.
 
 ## 论文模板（LaTeX / Typst） / Paper templates (LaTeX and Typst)
 

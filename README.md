@@ -12,19 +12,19 @@ AI 正在改变数学建模比赛。过去半年，GitHub 上名称或描述含�
 
 这份清单把能用、仍在维护的项目按用途整理好，并把各赛事的 AI 规定放在最前面，用之前先弄清楚边界。
 
-收录 125 个项目 · 数据更新于 2026-12-07
+收录 130 个项目 · 数据更新于 2026-12-07
 
-**2027 美赛（MCM/ICM）：2027 年 1 月 28 日至 2 月 1 日（美东时间），距开赛还有 52 天。** 赛期以 [COMAP 官网](https://www.contest.comap.com/undergraduate/contests/mcm/) 为准。
+**2027 美赛（MCM/ICM）：2027 年 1 月 28 日至 2 月 1 日（美东时间），距开赛还有 50 天。** 赛期以 [COMAP 官网](https://www.contest.comap.com/undergraduate/contests/mcm/) 为准。
 
 ## 目录
 
 - [先看规则：比赛允许怎么用 AI](#rules)
 - [怎么挑](#pick)
-- [全流程 Agent 应用](#cat-agents)（7）
-- [全流程 Skill（Claude Code / Codex 等）](#cat-skills)（27）
-- [专项 Skill：选题、选模型、单题型、摘要](#cat-focused)（11）
+- [全流程 Agent 应用](#cat-agents)（8）
+- [全流程 Skill（Claude Code / Codex 等）](#cat-skills)（29）
+- [专项 Skill：选题、选模型、单题型、摘要](#cat-focused)（12）
 - [研究生赛（华为杯）专用](#cat-gmcm)（4）
-- [论文评审、自查与 AI 使用说明](#cat-review)（4）
+- [论文评审、自查与 AI 使用说明](#cat-review)（5）
 - [论文模板（LaTeX / Typst）](#cat-templates)（10）
 - [教程与资料合集](#cat-learning)（9）
 - [算法与代码库](#cat-algorithms)（9）
@@ -83,6 +83,7 @@ AI 正在改变数学建模比赛。过去半年，GitHub 上名称或描述含�
 - **[Remit](https://github.com/zhou2030109-glitch/Remit)** · ★ 87 · 🤝<br>Remit 数模小助手：协调、建模、代码、论文四个 Agent 像一支队伍协作，题意、方案和最终成果由你确认；本地运行，可断点恢复。<br><sub>更新于 2026-12 · MIT</sub>
 - **[HaJiMi-Math-Model-Agent](https://github.com/yjz211/HaJiMi-Math-Model-Agent)** · ★ 59 · 🤝<br>本地桌面智能体，0–9 阶段的有状态工作流：冻结题目和数据、逐问建模求解、出图、LaTeX 论文，人工验收后生成代码附录、AI 使用说明和提交包。<br><sub>更新于 2026-09 · MIT</sub>
 - **[MathAgent](https://github.com/zxuexingzhijie/MathAgent)** · ★ 43 · 🚀 💤<br>基于 Spring AI Alibaba Graph 和 Vue 的建模研究系统，多智能体加代码解释器，自动构建、求解模型并输出报告。<br><sub>更新于 2025-11</sub>
+- **[OpenMathModel](https://github.com/IvanCodesDev/OpenMathModel)** · ★ - · 🤝<br>开源建模 Agent 工作台（Web + API + Worker），用状态机推进读题、数据准备、方案比较、代码实验、检验和论文，方案和数据两道关口由你审批，运行记录可复现；需要自己部署 PostgreSQL。<br><sub>💡 作者说明仍在开发中</sub>
 
 <a id="cat-skills"></a>
 ## 全流程 Skill（Claude Code / Codex 等）
@@ -116,6 +117,8 @@ AI 正在改变数学建模比赛。过去半年，GitHub 上名称或描述含�
 - **[Math-Modeling-Agent-Flow](https://github.com/mantou6666/Math-Modeling-Agent-Flow)** · ★ 28<br>Solver → Paper → Finalizer → Growth 四个 skill，覆盖建模、论文、提交前检查和赛后复盘。<br><sub>更新于 2026-08 · 国赛 · 美赛 · MIT</sub>
 - **[math-model-agent](https://github.com/chengziyue1222/math-model-agent)** · ★ 24<br>证据优先的建模工具箱：25 个模块的 Python 算法库、8 个 Codex skill 和国赛 LaTeX 模板，分探索、竞赛、审计三档流程，带阶段门和断点恢复。<br><sub>更新于 2026-11 · 国赛 · 美赛 · 华为杯 · 其他赛事 · 8 个 skill · MIT</sub>
 - **[mathmodel_workflow](https://github.com/smallpinksquare/mathmodel_workflow)** · ★ 9 · 🤝<br>国赛、美赛协作工作流：1 个总协调加 8 个配套 skill 和 3 个只读审查角色，每个小问固定一份总结，从建模、实现验证一直到 LaTeX 交接稿；支持 Codex、Claude Code、OpenCode，问题判断和关键取舍由你负责。<br><sub>更新于 2026-09 · 国赛 · 美赛 · 9 个 skill · MIT</sub>
+- **[Escap1ng/math-modeling-skill](https://github.com/Escap1ng/math-modeling-skill)** · ★ - · 🚀<br>单文件 skill（一份 SKILL.md）：八个阶段从环境检查、读题、选算法、写代码一直到出 PDF 和 Word 两版论文，自评不到 85 分就返工；也可以只做算法咨询、单问代码或润色。默认按国赛规范。<br><sub>国赛 · 美赛 · 华为杯 · 其他赛事 · 1 个 skill</sub>
+- **[math-modeling.skill](https://github.com/ai-lcs/math-modeling.skill)** · ★ -<br>从选题、数据审计、建模验证、制图到论文和提交终审的 skill，可以只做其中一段；重视样本外验证和数据泄漏，附数据画像、表格比对、图表检查和占位符扫描脚本，另带一个 Word 排版 skill。<br><sub>2 个 skill</sub>
 
 <a id="cat-focused"></a>
 ## 专项 Skill：选题、选模型、单题型、摘要
@@ -133,6 +136,7 @@ AI 正在改变数学建模比赛。过去半年，GitHub 上名称或描述含�
 - **[cumcm-taste](https://github.com/bydtesla1609/cumcm-taste)** · ★ 37<br>选模型之前先做事实审查：哪些现实因素会改变结果、哪些能省略、有没有阈值或滞后效应，先出“方法准入报告”再选模型。<br><sub>更新于 2026-08 · 国赛</sub>
 - **[cumcm-abstract-writing-skill](https://github.com/jjh666888/cumcm-abstract-writing-skill)** · ★ 28<br>国赛摘要专用：写、改、评摘要，起草后再以评委视角复核事实和质量。<br><sub>更新于 2026-08 · 国赛</sub>
 - **[shumo-expert](https://github.com/XiucuiGuan/shumo-expert)** · ★ 26 · 🎓<br>引导式学习：布鲁姆分层提问、苏格拉底追问、四阶段建模引导，只讲方法，不代求解、不代写代码，适合赛前训练和教学。<br><sub>更新于 2026-09 · 华为杯 · MIT</sub>
+- **[MCMICM-skill](https://github.com/haohao6666666/MCMICM-skill)** · ★ -<br>美赛英文论文的写作、绘图、LaTeX 排版三个 skill，依据 10 篇 O 奖论文（含 1 篇欧拉奖）的用语、配色和版面统计；附英文检查、统一配色出图和提交前检查脚本，模板同时支持美赛和亚太杯。<br><sub>美赛 · 其他赛事 · 3 个 skill</sub>
 
 <a id="cat-gmcm"></a>
 ## 研究生赛（华为杯）专用
@@ -153,6 +157,7 @@ AI 正在改变数学建模比赛。过去半年，GitHub 上名称或描述含�
 - **[cumcm-step-review](https://github.com/yuanchen-home/cumcm-step-review)** · ★ 319 · 🤝<br>国赛逐步审核版：问题重述、逐问建模、检验、摘要等每一部分先给方案，经你审核才写代码和正文，最后生成 AI 工具使用报告。<br><sub>更新于 2026-09 · 国赛 · 8 个 skill</sub>
 - **[mathematical-modeling-review](https://github.com/landawang-star/mathematical-modeling-review)** · ★ 104<br>把赛题和论文交给它，得到逐问诊断、五维评分、修改优先级和非官方的奖项区间预测。<br><sub>更新于 2026-11 · 国赛</sub><br><sub>💡 作者限定个人非商业使用</sub>
 - **[CUMCM-AI-Usage-Report](https://github.com/EmpyreanHYR/CUMCM-AI-Usage-Report)** · ★ 36 · 💤<br>国赛“AI 工具使用详情”LaTeX 模板：工具与版本、提问、回答、采纳和修改情况分框排版，附 Markdown 转 LaTeX 小工具。<br><sub>更新于 2025-09 · 国赛 · MIT</sub>
+- **[apmcm-manuscript-gate](https://github.com/mxbms/apmcm-manuscript-gate)** · ★ -<br>亚太杯成稿验收 skill，规则整理自 49 篇亚太杯优秀论文：13 道闸门加 100 分制评分，核心数值、独立验证等关键门不过就不放行；附审查初始化、证据校验和 Word 排版整改脚本。作者说明它不是官方评分标准。<br><sub>其他赛事 · 1 个 skill</sub>
 
 <a id="cat-templates"></a>
 ## 论文模板（LaTeX / Typst）

@@ -12,19 +12,19 @@ AI is changing modeling contests. In the last six months alone, more than 1,600 
 
 This list sorts the projects that work and are still maintained by what they do, and puts the contest rules first so you know the limits before you start.
 
-125 projects · data refreshed 2026-12-07
+130 projects · data refreshed 2026-12-07
 
-**MCM/ICM 2027 runs January 28 – February 1, 2027 (EST): 52 days to go.** Check dates on the [COMAP contest site](https://www.contest.comap.com/undergraduate/contests/mcm/).
+**MCM/ICM 2027 runs January 28 – February 1, 2027 (EST): 50 days to go.** Check dates on the [COMAP contest site](https://www.contest.comap.com/undergraduate/contests/mcm/).
 
 ## Contents
 
 - [Read the rules first: AI use in contests](#rules)
 - [Where to start](#pick)
-- [End-to-end agent apps](#cat-agents) (7)
-- [Full-workflow skills (Claude Code, Codex and others)](#cat-skills) (27)
-- [Focused skills: problem choice, model choice, one problem type, abstracts](#cat-focused) (11)
+- [End-to-end agent apps](#cat-agents) (8)
+- [Full-workflow skills (Claude Code, Codex and others)](#cat-skills) (29)
+- [Focused skills: problem choice, model choice, one problem type, abstracts](#cat-focused) (12)
 - [For the graduate contest (Huawei Cup)](#cat-gmcm) (4)
-- [Paper review, self-checks and AI-use statements](#cat-review) (4)
+- [Paper review, self-checks and AI-use statements](#cat-review) (5)
 - [Paper templates (LaTeX and Typst)](#cat-templates) (10)
 - [Tutorials and study collections](#cat-learning) (9)
 - [Algorithms and code](#cat-algorithms) (9)
@@ -83,6 +83,7 @@ Desktop or web apps that chain problem analysis, modeling, coding, figures and p
 - **[Remit](https://github.com/zhou2030109-glitch/Remit)** · ★ 87 · 🤝<br>Remit, a local workspace where coordinator, modeler, coder and writer agents work like a team while you sign off on the problem reading, the approach and the result; runs can resume from checkpoints.<br><sub>updated 2026-12 · MIT</sub>
 - **[HaJiMi-Math-Model-Agent](https://github.com/yjz211/HaJiMi-Math-Model-Agent)** · ★ 59 · 🤝<br>A local desktop agent with a stateful 0–9 stage workflow, from freezing the problem and data to per-question models, figures and a LaTeX paper, then a code appendix, AI-use statement and submission zip after your review.<br><sub>updated 2026-09 · MIT</sub>
 - **[MathAgent](https://github.com/zxuexingzhijie/MathAgent)** · ★ 43 · 🚀 💤<br>A modeling research system on Spring AI Alibaba Graph and Vue, with multiple agents and a code interpreter that build and solve models and write a report.<br><sub>updated 2025-11</sub>
+- **[OpenMathModel](https://github.com/IvanCodesDev/OpenMathModel)** · ★ - · 🤝<br>An open-source modeling agent workbench (web app, API and worker) whose state machine moves through problem reading, data prep, approach comparison, code experiments, checks and the paper, with your approval at the approach and data gates and reproducible run records; you set up PostgreSQL yourself.<br><sub>💡 The author notes it is still in development</sub>
 
 <a id="cat-skills"></a>
 ## Full-workflow skills (Claude Code, Codex and others)
@@ -116,6 +117,8 @@ Skill packs for coding agents that cover the whole contest, from reading the pro
 - **[Math-Modeling-Agent-Flow](https://github.com/mantou6666/Math-Modeling-Agent-Flow)** · ★ 28<br>Four skills, Solver, Paper, Finalizer and Growth, covering modeling, writing, pre-submission checks and a post-contest review.<br><sub>updated 2026-08 · CUMCM · MCM/ICM · MIT</sub>
 - **[math-model-agent](https://github.com/chengziyue1222/math-model-agent)** · ★ 24<br>An evidence-first modeling toolkit with a 25-module Python algorithm library, eight Codex skills and a CUMCM LaTeX template, offering rapid, competition and audit modes with stage gates and resumable runs.<br><sub>updated 2026-11 · CUMCM · MCM/ICM · Huawei Cup · Other contests · 8 skills · MIT</sub>
 - **[mathmodel_workflow](https://github.com/smallpinksquare/mathmodel_workflow)** · ★ 9 · 🤝<br>A collaborative CUMCM and MCM/ICM workflow with one coordinator, eight supporting skills and three read-only reviewers, a fixed summary per sub-question and a LaTeX hand-off draft; runs on Codex, Claude Code and OpenCode, and leaves problem judgment and key trade-offs to you.<br><sub>updated 2026-09 · CUMCM · MCM/ICM · 9 skills · MIT</sub>
+- **[Escap1ng/math-modeling-skill](https://github.com/Escap1ng/math-modeling-skill)** · ★ - · 🚀<br>A single-file skill (one SKILL.md) with eight stages from environment checks, problem analysis and algorithm choice to code and a paper in both PDF and Word, reworking until its self-score reaches 85; it can also just advise on algorithms, code one question or polish a draft. Follows CUMCM rules by default.<br><sub>CUMCM · MCM/ICM · Huawei Cup · Other contests · 1 skills</sub>
+- **[math-modeling.skill](https://github.com/ai-lcs/math-modeling.skill)** · ★ -<br>A skill covering problem choice, data audits, model validation, figures, the paper and a final submission audit, usable one step at a time; it stresses out-of-sample validation and data leakage, ships scripts for data profiling, table diffs, figure checks and placeholder scans, and adds a separate Word formatting skill.<br><sub>2 skills</sub>
 
 <a id="cat-focused"></a>
 ## Focused skills: problem choice, model choice, one problem type, abstracts
@@ -133,6 +136,7 @@ Small tools for one step that pair well with the full-workflow skills above.
 - **[cumcm-taste](https://github.com/bydtesla1609/cumcm-taste)** · ★ 37<br>A reality check before choosing a model: which real factors change the result, which can be dropped and whether thresholds or lags matter, written up before any model is allowed.<br><sub>updated 2026-08 · CUMCM</sub>
 - **[cumcm-abstract-writing-skill](https://github.com/jjh666888/cumcm-abstract-writing-skill)** · ★ 28<br>For CUMCM abstracts only: writes, revises or critiques an abstract, then re-checks facts and quality from a judge's point of view.<br><sub>updated 2026-08 · CUMCM</sub>
 - **[shumo-expert](https://github.com/XiucuiGuan/shumo-expert)** · ★ 26 · 🎓<br>A tutor that uses layered and Socratic questioning and a four-phase modeling guide; it teaches method only and will not solve or write code for you, which suits training and teaching.<br><sub>updated 2026-09 · Huawei Cup · MIT</sub>
+- **[MCMICM-skill](https://github.com/haohao6666666/MCMICM-skill)** · ★ -<br>Three skills for MCM/ICM English writing, figures and LaTeX layout, based on language, color and layout statistics from 10 Outstanding papers (one an Euler Award winner); includes an English linter, shared-palette plotting and a pre-submission checker, with templates for both MCM/ICM and APMCM.<br><sub>MCM/ICM · Other contests · 3 skills</sub>
 
 <a id="cat-gmcm"></a>
 ## For the graduate contest (Huawei Cup)
@@ -153,6 +157,7 @@ Use these before you submit. Scores and award predictions are unofficial.
 - **[cumcm-step-review](https://github.com/yuanchen-home/cumcm-step-review)** · ★ 319 · 🤝<br>Step-by-step CUMCM review: each part, from restatement and per-question models to tests and the abstract, is proposed first and written only after you approve, ending with the AI-use report.<br><sub>updated 2026-09 · CUMCM · 8 skills</sub>
 - **[mathematical-modeling-review](https://github.com/landawang-star/mathematical-modeling-review)** · ★ 104<br>Give it the problem and your paper to get a per-question diagnosis, five-part scores, what to fix first and an unofficial award range.<br><sub>updated 2026-11 · CUMCM</sub><br><sub>💡 Personal, non-commercial use only</sub>
 - **[CUMCM-AI-Usage-Report](https://github.com/EmpyreanHYR/CUMCM-AI-Usage-Report)** · ★ 36 · 💤<br>A LaTeX template for the CUMCM AI-use report, with boxes for tool and version, prompt, answer and what was kept or changed, plus a Markdown-to-LaTeX helper.<br><sub>updated 2025-09 · CUMCM · MIT</sub>
+- **[apmcm-manuscript-gate](https://github.com/mxbms/apmcm-manuscript-gate)** · ★ -<br>A final-draft review skill for APMCM built from 49 APMCM award-winning papers: 13 gates and a 100-point score, where failing a critical gate such as key numbers or independent validation blocks delivery; includes scripts to set up a review, check evidence and fix Word formatting. The author notes it is not the official grading standard.<br><sub>Other contests · 1 skills</sub>
 
 <a id="cat-templates"></a>
 ## Paper templates (LaTeX and Typst)
