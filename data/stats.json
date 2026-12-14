@@ -2,7 +2,7 @@
  "123-qw-as/Beacon": {
   "archived": false,
   "created": "2026-07-06",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-08-07",
   "stars": 174
@@ -10,7 +10,7 @@
  "1SPECOO/Huawei_Cup_2026_Mathematical_Modeling_latex": {
   "archived": false,
   "created": "2026-09-19",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-09-22",
   "stars": 71
@@ -18,7 +18,7 @@
  "Andiii208/dsh-ultramath": {
   "archived": false,
   "created": "2026-08-17",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-08-24",
   "stars": 43
@@ -26,23 +26,23 @@
  "BZDmathclub/bzd-math-modeling-skills": {
   "archived": false,
   "created": "2026-08-13",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-09-18",
-  "stars": 438
+  "stars": 439
  },
  "CQULeaf/MCM-ICM_Study_Resources": {
   "archived": false,
   "created": "2023-10-24",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2025-03-12",
-  "stars": 60
+  "stars": 61
  },
  "Cardinal-Operations/ORLM": {
   "archived": false,
   "created": "2024-05-29",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
   "pushed": "2025-09-18",
   "stars": 285
@@ -50,7 +50,7 @@
  "Cardinal-Operations/SIRL": {
   "archived": false,
   "created": "2025-05-14",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-04-15",
   "stars": 70
@@ -58,7 +58,7 @@
  "CosmicLinks/cumcm-problems": {
   "archived": false,
   "created": "2026-06-29",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-06-29",
   "stars": 97
@@ -66,23 +66,23 @@
  "DDXYY189/zhengdabei-survey-report-skill": {
   "archived": false,
   "created": "2026-09-17",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-09-25",
-  "stars": 44
+  "stars": 47
  },
  "DEAP/deap": {
   "archived": false,
   "created": "2014-05-21",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "LGPL-3.0",
   "pushed": "2026-04-17",
-  "stars": 6468
+  "stars": 6470
  },
  "DataArcTech/Awesome-LLMs-for-Mathematical-Modeling": {
   "archived": false,
   "created": "2026-01-08",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
   "pushed": "2026-11-06",
   "stars": 19
@@ -90,15 +90,15 @@
  "ERGO-Code/HiGHS": {
   "archived": false,
   "created": "2018-03-27",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-09",
-  "stars": 1977
+  "pushed": "2026-12-14",
+  "stars": 1995
  },
  "EmpyreanHYR/CUMCM-AI-Usage-Report": {
   "archived": false,
   "created": "2025-08-27",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2025-09-01",
   "stars": 36
@@ -106,7 +106,7 @@
  "Escap1ng/math-modeling-skill": {
   "archived": false,
   "created": "2026-07-19",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-12-04",
   "stars": 23
@@ -114,7 +114,7 @@
  "FelixYuan-YF/MCM-ICM": {
   "archived": false,
   "created": "2025-01-20",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2025-02-21",
   "stars": 35
@@ -122,7 +122,7 @@
  "FreedomIntelligence/Mamo": {
   "archived": false,
   "created": "2024-05-21",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "CC-BY-SA-4.0",
   "pushed": "2026-11-29",
   "stars": 16
@@ -130,7 +130,7 @@
  "GuangLun2000/COMAP-MCM-2026": {
   "archived": false,
   "created": "2023-03-07",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "BSD-2-Clause",
   "pushed": "2026-01-31",
   "stars": 407
@@ -138,7 +138,7 @@
  "HBdingdang/math-model": {
   "archived": false,
   "created": "2023-08-31",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2023-09-10",
   "stars": 278
@@ -146,31 +146,31 @@
  "HuangCongQing/Algorithms_MathModels": {
   "archived": false,
   "created": "2017-12-23",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2022-12-25",
-  "stars": 2461
+  "stars": 2463
  },
  "IvanCodesDev/OpenMathModel": {
   "archived": false,
   "created": "2026-07-29",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
-  "pushed": "2026-12-06",
+  "pushed": "2026-12-12",
   "stars": 9
  },
  "JiahaoLiu2005/Mathematical_Contest_in_Modeling": {
   "archived": false,
   "created": "2026-07-31",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-09-08",
-  "stars": 108
+  "stars": 109
  },
  "Koorye/mathmodeling": {
   "archived": false,
   "created": "2021-11-17",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "GPL-2.0",
   "pushed": "2024-04-07",
   "stars": 92
@@ -178,7 +178,7 @@
  "LEEHAHAHAHA/math-modeling-skill": {
   "archived": false,
   "created": "2026-09-02",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "NOASSERTION",
   "pushed": "2026-09-02",
   "stars": 29
@@ -186,7 +186,7 @@
  "LUKEQ420/MCM-ICM-2025-E-Nitrogen-Cycling-Model": {
   "archived": false,
   "created": "2025-08-16",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-01-17",
   "stars": 110
@@ -194,7 +194,7 @@
  "Lanrzip/Mathematical-Modeling": {
   "archived": false,
   "created": "2020-07-29",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2020-07-29",
   "stars": 563
@@ -202,55 +202,55 @@
  "Lucasuiii/modeling-workbench": {
   "archived": false,
   "created": "2026-08-29",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-11-27",
-  "stars": 187
+  "stars": 188
  },
  "Lupynow/math-modeling-skills": {
   "archived": false,
   "created": "2026-05-23",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-07-31",
-  "stars": 466
+  "stars": 472
  },
  "Mr-potato-123/cumcm-paper-hand-skill": {
   "archived": false,
   "created": "2026-08-15",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-08-18",
-  "stars": 218
+  "stars": 219
  },
  "Nahuyiur/2025-MCM-ICM-Problem-C": {
   "archived": false,
   "created": "2025-07-23",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-09-26",
-  "stars": 151
+  "stars": 153
  },
  "NineAbyss/OR-License": {
   "archived": false,
   "created": "2026-10-15",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
-  "pushed": "2026-12-08",
-  "stars": 195
+  "pushed": "2026-12-14",
+  "stars": 204
  },
  "Nixtla/statsforecast": {
   "archived": false,
   "created": "2021-11-24",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
-  "pushed": "2026-12-09",
-  "stars": 5016
+  "pushed": "2026-12-12",
+  "stars": 5025
  },
  "Odyphus/MathModel-Copilot": {
   "archived": false,
   "created": "2026-10-07",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-10-10",
   "stars": 77
@@ -258,15 +258,15 @@
  "Pyomo/pyomo": {
   "archived": false,
   "created": "2016-05-27",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "NOASSERTION",
   "pushed": "2026-12-07",
-  "stars": 2580
+  "stars": 2582
  },
  "QInzhengk/Math-Model-and-Machine-Learning": {
   "archived": false,
   "created": "2022-04-24",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-11-05",
   "stars": 663
@@ -274,15 +274,15 @@
  "QTH1225/LaTeX-in-ICM-MCM": {
   "archived": false,
   "created": "2023-12-15",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "LPPL-1.3c",
   "pushed": "2026-10-28",
-  "stars": 302
+  "stars": 307
  },
  "RabbitWhite1/Mathematical-Modeling-In-Python": {
   "archived": false,
   "created": "2020-01-28",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2020-09-12",
   "stars": 223
@@ -290,31 +290,31 @@
  "RealSeaberry/AutoMCM-Pro": {
   "archived": false,
   "created": "2026-03-14",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-09-10",
-  "stars": 276
+  "stars": 275
  },
  "SALib/SALib": {
   "archived": false,
   "created": "2013-05-30",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-12-06",
-  "stars": 1035
+  "stars": 1037
  },
  "SDXorg/pysd": {
   "archived": false,
   "created": "2013-12-16",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-12-02",
-  "stars": 467
+  "stars": 468
  },
  "STL-CC/Mathematical-modeling-algorithm-and-Application": {
   "archived": false,
   "created": "2020-07-23",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-02-05",
   "stars": 49
@@ -322,7 +322,7 @@
  "ShituoMa/mathematical_modeling_python": {
   "archived": false,
   "created": "2022-06-06",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2024-05-21",
   "stars": 174
@@ -330,7 +330,7 @@
  "Taron0323/Huawei-Cup-Mathematical-Modeling-Skill": {
   "archived": false,
   "created": "2026-09-23",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-09-23",
   "stars": 19
@@ -338,15 +338,15 @@
  "Valdecy/pyDecision": {
   "archived": false,
   "created": "2020-08-10",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "NOASSERTION",
   "pushed": "2026-10-15",
-  "stars": 376
+  "stars": 377
  },
  "WuXinbo-bo/Math-model-skills": {
   "archived": false,
   "created": "2026-06-23",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-09-21",
   "stars": 113
@@ -354,10 +354,10 @@
  "XiaoMaColtAI/math-modeling-skill": {
   "archived": false,
   "created": "2026-01-24",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
-  "pushed": "2026-12-09",
-  "stars": 2027
+  "pushed": "2026-12-14",
+  "stars": 2035
  },
  "XiucuiGuan/shumo-expert": {
   "archived": false,
@@ -370,7 +370,7 @@
  "a-kkiri/CUMCM-typst-template": {
   "archived": false,
   "created": "2024-03-05",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
   "pushed": "2025-07-31",
   "stars": 34
@@ -378,7 +378,7 @@
  "ai-lcs/math-modeling.skill": {
   "archived": false,
   "created": "2026-07-18",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-11-18",
   "stars": 8
@@ -386,39 +386,39 @@
  "alectimison-maker/2026MCM-ICM_C": {
   "archived": false,
   "created": "2026-01-28",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-05-12",
-  "stars": 29
+  "stars": 31
  },
  "anticipate218/math-modeling-skill": {
   "archived": false,
   "created": "2026-09-11",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-10-10",
-  "stars": 62
+  "stars": 63
  },
  "bwz96sco/or_llm_agent": {
   "archived": false,
   "created": "2025-03-08",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-09-30",
-  "stars": 109
+  "stars": 110
  },
  "bydtesla1609/cumcm-taste": {
   "archived": false,
   "created": "2026-08-19",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-08-19",
-  "stars": 36
+  "stars": 39
  },
  "capwitf/My-MathModeling-skills": {
   "archived": false,
   "created": "2026-06-11",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-07-19",
   "stars": 61
@@ -426,7 +426,7 @@
  "chengyike20110519-create/MathModelRun": {
   "archived": false,
   "created": "2026-09-11",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-10-27",
   "stars": 115
@@ -434,7 +434,7 @@
  "chengziyue1222/math-model-agent": {
   "archived": false,
   "created": "2026-07-08",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-11-02",
   "stars": 24
@@ -442,7 +442,7 @@
  "cjh-solver/MathModeling-Skills-Arsenal": {
   "archived": false,
   "created": "2026-10-22",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
   "pushed": "2026-11-20",
   "stars": 114
@@ -450,7 +450,7 @@
  "cny123222/CUMCM-2024A-Bench-Dragon": {
   "archived": false,
   "created": "2025-06-23",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2025-06-27",
   "stars": 62
@@ -458,71 +458,71 @@
  "coin-or/pulp": {
   "archived": false,
   "created": "2015-03-15",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "NOASSERTION",
   "pushed": "2026-12-06",
-  "stars": 2503
+  "stars": 2504
  },
  "cvxpy/cvxpy": {
   "archived": false,
   "created": "2013-07-01",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
-  "pushed": "2026-12-07",
-  "stars": 6424
+  "pushed": "2026-12-14",
+  "stars": 6427
  },
  "datawhalechina/intro-mathmodel": {
   "archived": false,
   "created": "2024-04-21",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-01-16",
-  "stars": 965
+  "stars": 966
  },
  "dick20/MCM-ICM": {
   "archived": false,
   "created": "2019-01-23",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2025-07-23",
-  "stars": 2376
+  "stars": 2382
  },
  "garrettj403/SciencePlots": {
   "archived": false,
   "created": "2018-08-13",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-06-23",
-  "stars": 9472
+  "stars": 9484
  },
  "geatpy-dev/geatpy": {
   "archived": false,
   "created": "2018-08-23",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "LGPL-3.0",
   "pushed": "2026-02-05",
-  "stars": 2120
+  "stars": 2119
  },
  "google/or-tools": {
   "archived": false,
   "created": "2015-02-21",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
-  "pushed": "2026-12-08",
-  "stars": 14530
+  "pushed": "2026-12-14",
+  "stars": 14657
  },
  "guofei9987/scikit-opt": {
   "archived": false,
   "created": "2017-12-05",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-03-25",
-  "stars": 6743
+  "stars": 6745
  },
  "hacheyz/PMMAA": {
   "archived": false,
   "created": "2022-08-03",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "GPL-3.0",
   "pushed": "2024-08-27",
   "stars": 426
@@ -530,15 +530,15 @@
  "handsomeZR-netizen/mathmodel-skill": {
   "archived": false,
   "created": "2026-05-05",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-09-26",
-  "stars": 312
+  "stars": 313
  },
  "haohao6666666/MCMICM-skill": {
   "archived": false,
   "created": "2026-11-28",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "NOASSERTION",
   "pushed": "2026-11-28",
   "stars": 6
@@ -546,15 +546,15 @@
  "haoxilin/cumcm-live-workflow-skill": {
   "archived": false,
   "created": "2026-08-23",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-09-07",
-  "stars": 194
+  "pushed": "2026-12-11",
+  "stars": 196
  },
  "jayxin/cumcm": {
   "archived": false,
   "created": "2026-08-04",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "LPPL-1.3c",
   "pushed": "2026-08-29",
   "stars": 39
@@ -562,15 +562,15 @@
  "jihe520/MathModelAgent": {
   "archived": false,
   "created": "2025-01-30",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
-  "pushed": "2026-12-06",
-  "stars": 6489
+  "pushed": "2026-12-10",
+  "stars": 6492
  },
  "jirouvan/GMCM2026-LaTeX": {
   "archived": false,
   "created": "2026-09-20",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-09-20",
   "stars": 33
@@ -578,7 +578,7 @@
  "jjh666888/cumcm-abstract-writing-skill": {
   "archived": false,
   "created": "2026-08-10",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-08-12",
   "stars": 28
@@ -586,31 +586,31 @@
  "jsChen-biostat/math-modelCN": {
   "archived": false,
   "created": "2026-09-12",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-09-12",
-  "stars": 67
+  "stars": 69
  },
  "jump-dev/JuMP.jl": {
   "archived": false,
   "created": "2012-10-10",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "NOASSERTION",
-  "pushed": "2026-11-26",
-  "stars": 2492
+  "pushed": "2026-12-12",
+  "stars": 2496
  },
  "kael-odin/awesome-academic-research-skills": {
   "archived": false,
   "created": "2026-06-30",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-08",
-  "stars": 337
+  "pushed": "2026-12-13",
+  "stars": 360
  },
  "landawang-star/mathematical-modeling-review": {
   "archived": false,
   "created": "2026-07-16",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "NOASSERTION",
   "pushed": "2026-11-08",
   "stars": 104
@@ -618,7 +618,7 @@
  "latexstudio-org/mcmthesis": {
   "archived": false,
   "created": "2020-01-22",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "NOASSERTION",
   "pushed": "2024-01-25",
   "stars": 196
@@ -626,15 +626,15 @@
  "latexstudio/CUMCMThesis": {
   "archived": false,
   "created": "2015-08-14",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-08-26",
-  "stars": 1454
+  "stars": 1456
  },
  "latexstudio/GMCMthesis": {
   "archived": false,
   "created": "2017-09-12",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2024-09-17",
   "stars": 330
@@ -642,7 +642,7 @@
  "leost123456/Mathematical-modeling-model": {
   "archived": false,
   "created": "2021-12-04",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "GPL-3.0",
   "pushed": "2024-07-30",
   "stars": 201
@@ -650,15 +650,15 @@
  "li-group/OptiChat": {
   "archived": false,
   "created": "2023-08-06",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-06",
+  "pushed": "2026-12-11",
   "stars": 74
  },
  "linggm3/2023_CUMCM_National-First-Prize": {
   "archived": false,
   "created": "2024-03-01",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2025-08-02",
   "stars": 63
@@ -666,7 +666,7 @@
  "liufanshan11/cumcm-b-problem-lfs": {
   "archived": false,
   "created": "2026-08-18",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-08-18",
   "stars": 116
@@ -674,7 +674,7 @@
  "liufanshan11/cumcm-c-problem-lfs": {
   "archived": false,
   "created": "2026-08-24",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-08-24",
   "stars": 146
@@ -682,15 +682,15 @@
  "liujiyaoFDU/2021-ICM-D-Outstanding": {
   "archived": false,
   "created": "2022-01-01",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2022-02-17",
-  "stars": 99
+  "stars": 100
  },
  "mantou6666/Math-Modeling-Agent-Flow": {
   "archived": false,
   "created": "2026-08-19",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-08-20",
   "stars": 28
@@ -698,31 +698,31 @@
  "mesa/mesa": {
   "archived": false,
   "created": "2014-09-19",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
-  "pushed": "2026-12-09",
-  "stars": 4003
+  "pushed": "2026-12-14",
+  "stars": 4011
  },
  "meta/prophet": {
   "archived": false,
   "created": "2016-11-16",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-12-07",
-  "stars": 20540
+  "stars": 20549
  },
  "modelscope/Awesome-Vibe-Research": {
   "archived": false,
   "created": "2026-06-12",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
   "pushed": "2026-11-11",
-  "stars": 485
+  "stars": 486
  },
  "mxbms/apmcm-manuscript-gate": {
   "archived": false,
   "created": "2026-11-13",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-11-13",
   "stars": 10
@@ -730,15 +730,15 @@
  "networkx/networkx": {
   "archived": false,
   "created": "2010-09-06",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "NOASSERTION",
-  "pushed": "2026-12-08",
-  "stars": 17452
+  "pushed": "2026-12-14",
+  "stars": 17458
  },
  "nl4opt/ORQA": {
   "archived": false,
   "created": "2024-12-21",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2025-06-07",
   "stars": 52
@@ -746,15 +746,15 @@
  "personqianduixue/Math_Model": {
   "archived": false,
   "created": "2021-10-09",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2023-12-01",
-  "stars": 5420
+  "stars": 5434
  },
  "qssxbhxy/2019GMCM": {
   "archived": false,
   "created": "2019-12-02",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MPL-2.0",
   "pushed": "2019-12-02",
   "stars": 62
@@ -762,7 +762,7 @@
  "rootkiller6788/mathmodel-skill": {
   "archived": false,
   "created": "2026-09-01",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-12-08",
   "stars": 74
@@ -770,7 +770,7 @@
  "rudykon/GMCM2026-LaTeX-Template": {
   "archived": false,
   "created": "2026-09-15",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-09-29",
   "stars": 37
@@ -778,7 +778,7 @@
  "scipopt/PySCIPOpt": {
   "archived": false,
   "created": "2016-05-19",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-11-29",
   "stars": 1004
@@ -786,7 +786,7 @@
  "seanys/CUMCM2020-Desert-Game": {
   "archived": false,
   "created": "2020-11-22",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2020-12-05",
   "stars": 76
@@ -794,39 +794,39 @@
  "sghwr/AutoMM": {
   "archived": false,
   "created": "2026-07-28",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-08-26",
-  "stars": 228
+  "stars": 229
  },
  "siyunhao2025-beep/Huaweibei-cool": {
   "archived": false,
   "created": "2026-09-20",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "NOASSERTION",
   "pushed": "2026-09-25",
-  "stars": 88
+  "stars": 90
  },
  "siyunhao2025-beep/math-modeling-to-sci-skill": {
   "archived": false,
   "created": "2026-08-19",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "NOASSERTION",
-  "pushed": "2026-12-09",
-  "stars": 43
+  "pushed": "2026-12-14",
+  "stars": 46
  },
  "sktime/sktime": {
   "archived": false,
   "created": "2018-11-06",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "BSD-3-Clause",
-  "pushed": "2026-12-06",
-  "stars": 10119
+  "pushed": "2026-12-14",
+  "stars": 10131
  },
  "smallpinksquare/mathmodel_workflow": {
   "archived": false,
   "created": "2026-09-17",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-09-17",
   "stars": 9
@@ -834,31 +834,31 @@
  "statsmodels/statsmodels": {
   "archived": false,
   "created": "2011-06-12",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "BSD-3-Clause",
-  "pushed": "2026-12-08",
-  "stars": 11793
+  "pushed": "2026-12-14",
+  "stars": 11807
  },
  "sweetcornna/mathodology": {
   "archived": false,
   "created": "2026-04-20",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-11-23",
-  "stars": 355
+  "pushed": "2026-12-10",
+  "stars": 359
  },
  "sympy/sympy": {
   "archived": false,
   "created": "2010-04-30",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "NOASSERTION",
-  "pushed": "2026-12-09",
-  "stars": 15178
+  "pushed": "2026-12-14",
+  "stars": 15195
  },
  "teshnizi/OptiMUS": {
   "archived": false,
   "created": "2023-10-05",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-11-27",
   "stars": 316
@@ -866,23 +866,23 @@
  "the-dual-space/pymoo": {
   "archived": false,
   "created": "2017-09-19",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
-  "pushed": "2026-11-29",
-  "stars": 3014
+  "pushed": "2026-12-13",
+  "stars": 3017
  },
  "usail-hkust/LLM-MM-Agent": {
   "archived": false,
   "created": "2025-05-20",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "GPL-3.0",
   "pushed": "2026-09-28",
-  "stars": 751
+  "stars": 753
  },
  "usst-yk/cumcm-math-modeling-codex-skill": {
   "archived": false,
   "created": "2026-05-09",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-05-16",
   "stars": 38
@@ -890,7 +890,7 @@
  "weibu123/Auto-Modeling-Skill": {
   "archived": false,
   "created": "2026-09-15",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-09-18",
   "stars": 53
@@ -898,7 +898,7 @@
  "woodfishhhh/EZ_math_model": {
   "archived": false,
   "created": "2026-05-19",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-07-28",
   "stars": 43
@@ -906,23 +906,23 @@
  "xieyouxixi/hwb-math-modeling-skills": {
   "archived": false,
   "created": "2026-09-16",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-10-20",
-  "stars": 193
+  "stars": 195
  },
  "xuec699-sudo/math-modeling-skills": {
   "archived": false,
   "created": "2026-06-05",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
-  "pushed": "2026-11-29",
-  "stars": 250
+  "pushed": "2026-12-12",
+  "stars": 251
  },
  "xzwwwwww/Enhanced-mathmodel-Codex-skills": {
   "archived": false,
   "created": "2026-05-06",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-05-06",
   "stars": 116
@@ -930,7 +930,7 @@
  "y3519712124-ui/math-modeling-contest-route-selection": {
   "archived": false,
   "created": "2026-06-19",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-06-19",
   "stars": 92
@@ -938,7 +938,7 @@
  "yan-fanyu/CUMCM-Paper-And-SourceCode": {
   "archived": false,
   "created": "2024-07-20",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2025-06-28",
   "stars": 72
@@ -946,7 +946,7 @@
  "yan315598-design/mathmodel-studio": {
   "archived": false,
   "created": "2026-09-04",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-09-22",
   "stars": 47
@@ -954,15 +954,15 @@
  "ydchen0806/24ICM_E_O_Award_Paper_code": {
   "archived": false,
   "created": "2024-05-03",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2024-07-23",
-  "stars": 88
+  "stars": 89
  },
  "yifengchen07/cumcm-latex-template": {
   "archived": false,
   "created": "2026-04-15",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-08-31",
   "stars": 118
@@ -970,7 +970,7 @@
  "yjz211/HaJiMi-Math-Model-Agent": {
   "archived": false,
   "created": "2026-09-06",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-09-10",
   "stars": 59
@@ -978,7 +978,7 @@
  "yuanchen-home/cumcm-step-review": {
   "archived": false,
   "created": "2026-08-15",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "NOASSERTION",
   "pushed": "2026-09-04",
   "stars": 319
@@ -986,7 +986,7 @@
  "yugwl/-MCM-ICM-CUMCM-100-AI-Prompts-": {
   "archived": false,
   "created": "2026-01-17",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2025-11-29",
   "stars": 46
@@ -994,23 +994,23 @@
  "yushui2022/MathModel-Skill": {
   "archived": false,
   "created": "2026-01-29",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-10-24",
-  "stars": 468
+  "stars": 467
  },
  "zhanwen/MathModel": {
   "archived": false,
   "created": "2018-07-15",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2025-09-20",
-  "stars": 12556
+  "stars": 12571
  },
  "zhenhua-chen1/Postgraduate-Mathematical-Contest-in-Modelling2": {
   "archived": false,
   "created": "2022-05-17",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-09-22",
   "stars": 228
@@ -1018,39 +1018,39 @@
  "zhnnky329/MathModeling-skills": {
   "archived": false,
   "created": "2026-04-26",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-12-02",
-  "stars": 1153
+  "stars": 1154
  },
  "zhou2030109-glitch/Remit": {
   "archived": false,
   "created": "2026-08-18",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-08",
-  "stars": 88
+  "pushed": "2026-12-14",
+  "stars": 89
  },
  "zhu-hailin/cumcm-modeling-analyst": {
   "archived": false,
   "created": "2026-08-07",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-09-30",
-  "stars": 28
+  "stars": 29
  },
  "zichuan-liu/WHUT_CUMCM20": {
   "archived": false,
   "created": "2020-06-16",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2022-05-02",
-  "stars": 177
+  "stars": 178
  },
  "zsy0x/math_model": {
   "archived": false,
   "created": "2024-09-02",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-08-09",
   "stars": 90
@@ -1058,7 +1058,7 @@
  "zxuexingzhijie/MathAgent": {
   "archived": false,
   "created": "2025-09-27",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2025-11-21",
   "stars": 43
