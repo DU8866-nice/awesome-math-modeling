@@ -16,7 +16,7 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | mode | contes
 - https://github.com/123-qw-as/Beacon | stars=173 | pushed=2026-08-07 | mode=collab | contests=mcm,gmcm | skills=-
   - 基于 LangGraph 的多智能体流水线，面向美赛和研赛：读题、建模、写代码、出图、成文并编译 PDF，关键节点人工审核；有网页界面和命令行。
   - A LangGraph multi-agent pipeline for MCM/ICM and graduate contests that analyzes, models, codes, plots and compiles a PDF paper, with human review at key checkpoints; web UI and CLI.
-- https://github.com/zhou2030109-glitch/Remit | stars=90 | pushed=2026-12-18 | mode=collab | contests=- | skills=-
+- https://github.com/zhou2030109-glitch/Remit | stars=90 | pushed=2026-12-21 | mode=collab | contests=- | skills=-
   - Remit 数模小助手：协调、建模、代码、论文四个 Agent 像一支队伍协作，题意、方案和最终成果由你确认；本地运行，可断点恢复。
   - Remit, a local workspace where coordinator, modeler, coder and writer agents work like a team while you sign off on the problem reading, the approach and the result; runs can resume from checkpoints.
 - https://github.com/yjz211/HaJiMi-Math-Model-Agent | stars=59 | pushed=2026-09-10 | mode=collab | contests=- | skills=-
@@ -32,22 +32,22 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | mode | contes
 
 ## 全流程 Skill（Claude Code / Codex 等） / Full-workflow skills (Claude Code, Codex and others)
 
-- https://github.com/XiaoMaColtAI/math-modeling-skill | stars=2046 | pushed=2026-12-20 | mode=- | contests=cumcm,mcm | skills=14
+- https://github.com/XiaoMaColtAI/math-modeling-skill | stars=2048 | pushed=2026-12-22 | mode=- | contests=cumcm,mcm | skills=14
   - 建模分析 → 代码实现 → 论文撰写三阶段，可以只跑其中一段；Python 和 MATLAB 双语言，附优化、预测、评价、图论等算法资源库，产出 Word 论文。
   - Three stages, analysis, code and paper, that can also run one at a time; Python and MATLAB, an algorithm library for optimization, forecasting, evaluation and graphs, and a Word paper at the end.
-- https://github.com/zhnnky329/MathModeling-skills | stars=1161 | pushed=2026-12-02 | mode=collab | contests=- | skills=28
+- https://github.com/zhnnky329/MathModeling-skills | stars=1163 | pushed=2026-12-02 | mode=collab | contests=- | skills=28
   - 新版从“自动驾驶”改为“助手”：两道硬门由你决定，三个审计角色把关能否提交；支持 Python 与 MATLAB / 北太天元，旧的全自动版保留在 legacy 分支。
   - Now an assistant rather than an autopilot: you decide two hard gates and three auditors decide whether the paper is ready; Python and MATLAB/Baltamatica branches, with the old full-auto version kept on a legacy branch.
-- https://github.com/Lupynow/math-modeling-skills | stars=482 | pushed=2026-12-19 | mode=- | contests=cumcm,mcm | skills=2
+- https://github.com/Lupynow/math-modeling-skills | stars=483 | pushed=2026-12-19 | mode=- | contests=cumcm,mcm | skills=2
   - 解题和写论文两个 skill，规则提炼自 150 多篇国赛一等、美赛 O/F 奖论文，含 95+ 场景的模型决策矩阵、8 本算法手册和 22 个 Python 模板。
   - A solver skill and a paper skill whose rules come from 150+ CUMCM first-prize and MCM/ICM O/F papers, with a 95-scenario model decision matrix, eight algorithm cookbooks and 22 Python templates.
-- https://github.com/yushui2022/MathModel-Skill | stars=466 | pushed=2026-12-15 | mode=- | contests=- | skills=12
+- https://github.com/yushui2022/MathModel-Skill | stars=465 | pushed=2026-12-15 | mode=- | contests=- | skills=12
   - 分 Lite / Flash / Standard / Pro 四档，Agent 真正运行代码、整理图表和证据后再写论文并检查，支持原生 Word 公式和 PDF 渲染检查；适配 Trae、Claude Code、Codex。
   - Four tiers, Lite to Pro, where the agent actually runs code and gathers figures and evidence before writing and checking the paper, with native Word equations and PDF render checks; for Trae, Claude Code and Codex.
 - https://github.com/sweetcornna/mathodology | stars=363 | pushed=2026-12-19 | mode=- | contests=mcm,cumcm,other | skills=9
   - 9 个技能、8 个角色加一个桌面工作台：记录实验、核对论文里的数字和图表、核验引用，附 46 类图表模板和敏感性、蒙特卡罗等 18 个实验组件。
   - Nine skills, eight roles and a desktop workbench that logs runs, checks the paper's numbers and figures and verifies citations, plus 46 chart templates and 18 experiment components such as sensitivity and Monte Carlo.
-- https://github.com/handsomeZR-netizen/mathmodel-skill | stars=314 | pushed=2026-12-18 | mode=collab | contests=cumcm,mcm,other | skills=2
+- https://github.com/handsomeZR-netizen/mathmodel-skill | stars=312 | pushed=2026-12-18 | mode=collab | contests=cumcm,mcm,other | skills=2
   - 把比赛拆成 10 个阶段和一份共享决策日志，团队只回答编号问题，随时说“看进度”；提交前检查匿名、页数和 AI 披露。
   - Splits the contest into ten stages with a shared decision log; the team answers numbered questions and can ask for progress at any time, and anonymity, page limits and AI disclosure are checked before submission.
 - https://github.com/RealSeaberry/AutoMCM-Pro | stars=275 | pushed=2026-09-10 | mode=auto | contests=- | skills=7
@@ -76,13 +76,13 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | mode | contes
 - https://github.com/Odyphus/MathModel-Copilot | stars=78 | pushed=2026-10-10 | mode=- | contests=cumcm,mcm | skills=3
   - 面向国赛、美赛的建模助手和 skill：审题、模型比较、运行 Python、结果核验、论文辅助和团队协作。
   - A modeling assistant and skill for CUMCM and MCM/ICM: problem reading, model comparison, running Python, result checks, paper help and teamwork.
-- https://github.com/rootkiller6788/mathmodel-skill | stars=74 | pushed=2026-12-15 | mode=collab | contests=cumcm,mcm,other | skills=8
+- https://github.com/rootkiller6788/mathmodel-skill | stars=73 | pushed=2026-12-15 | mode=collab | contests=cumcm,mcm,other | skills=8
   - 国赛、美赛、电工杯统一工作流：10 个阶段、共享决策日志、确定性脚本和独立检查，Codex 和 Claude Code 可以在同一个目录里接力。
   - One workflow for CUMCM, MCM/ICM and the Electrician's Cup: ten stages, a shared decision log, deterministic scripts and independent gates, so Codex and Claude Code can take turns in one workspace.
-- https://github.com/jsChen-biostat/math-modelCN | stars=71 | pushed=2026-09-12 | mode=- | contests=cumcm | skills=26
+- https://github.com/jsChen-biostat/math-modelCN | stars=72 | pushed=2026-09-12 | mode=- | contests=cumcm | skills=26
   - 六步工作流、26 个 skill：赛题分析、建模、编码、科研绘图、论文和查重验收，附绘图模板画廊和算法资料库。
   - A six-step workflow with 26 skills for analysis, modeling, coding, scientific plots, writing and final checks, plus a plot gallery and algorithm notes.
-- https://github.com/anticipate218/math-modeling-skill | stars=63 | pushed=2026-12-19 | mode=collab | contests=cumcm,gmcm,mcm | skills=-
+- https://github.com/anticipate218/math-modeling-skill | stars=65 | pushed=2026-12-19 | mode=collab | contests=cumcm,gmcm,mcm | skills=-
   - 定位是“懂规则、懂评阅的教练”而不是自动写论文：审题选题、选模型、做检验、按规范写，提交前逐项检查会直接出局的红线。
   - Pitched as a coach that knows the rules and the judging, not a paper generator: problem choice, model choice, validation and writing to spec, with a pre-submission check of disqualifying mistakes.
 - https://github.com/capwitf/My-MathModeling-skills | stars=61 | pushed=2026-07-19 | mode=collab | contests=cumcm | skills=14
@@ -115,15 +115,15 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | mode | contes
 - https://github.com/Escap1ng/math-modeling-skill | stars=24 | pushed=2026-12-19 | mode=auto | contests=cumcm,mcm,gmcm,other | skills=1
   - 单文件 skill（一份 SKILL.md）：八个阶段从环境检查、读题、选算法、写代码一直到出 PDF 和 Word 两版论文，自评不到 85 分就返工；也可以只做算法咨询、单问代码或润色。默认按国赛规范。
   - A single-file skill (one SKILL.md) with eight stages from environment checks, problem analysis and algorithm choice to code and a paper in both PDF and Word, reworking until its self-score reaches 85; it can also just advise on algorithms, code one question or polish a draft. Follows CUMCM rules by default.
+- https://github.com/NemoArce2007/cumcm-skills | stars=12 | pushed=2026-12-09 | mode=- | contests=cumcm | skills=17
+  - 国赛 skill 包：17 个技能分管读题、选模型、数据与代码、检验出图、写论文、按评委标准复查和 AI 声明，靠状态文件和各自的验收清单推进，没过验收就退回去改；不知道用哪个时，ask-cumcm 只推荐一个。
+  - A CUMCM skill pack of 17 skills for problem reading, model choice, data and code, validation and figures, the paper, a judge-style review and the AI statement; a state file and each skill's acceptance checklist move the work forward and send it back when a check fails, and ask-cumcm recommends a single skill when you're unsure.
 - https://github.com/smallpinksquare/mathmodel_workflow | stars=9 | pushed=2026-09-17 | mode=collab | contests=cumcm,mcm | skills=9
   - 国赛、美赛协作工作流：1 个总协调加 8 个配套 skill 和 3 个只读审查角色，每个小问固定一份总结，从建模、实现验证一直到 LaTeX 交接稿；支持 Codex、Claude Code、OpenCode，问题判断和关键取舍由你负责。
   - A collaborative CUMCM and MCM/ICM workflow with one coordinator, eight supporting skills and three read-only reviewers, a fixed summary per sub-question and a LaTeX hand-off draft; runs on Codex, Claude Code and OpenCode, and leaves problem judgment and key trade-offs to you.
 - https://github.com/ai-lcs/math-modeling.skill | stars=8 | pushed=2026-11-18 | mode=- | contests=- | skills=2
   - 从选题、数据审计、建模验证、制图到论文和提交终审的 skill，可以只做其中一段；重视样本外验证和数据泄漏，附数据画像、表格比对、图表检查和占位符扫描脚本，另带一个 Word 排版 skill。
   - A skill covering problem choice, data audits, model validation, figures, the paper and a final submission audit, usable one step at a time; it stresses out-of-sample validation and data leakage, ships scripts for data profiling, table diffs, figure checks and placeholder scans, and adds a separate Word formatting skill.
-- https://github.com/NemoArce2007/cumcm-skills | stars=? | pushed=? | mode=- | contests=cumcm | skills=17
-  - 国赛 skill 包：17 个技能分管读题、选模型、数据与代码、检验出图、写论文、按评委标准复查和 AI 声明，靠状态文件和各自的验收清单推进，没过验收就退回去改；不知道用哪个时，ask-cumcm 只推荐一个。
-  - A CUMCM skill pack of 17 skills for problem reading, model choice, data and code, validation and figures, the paper, a judge-style review and the AI statement; a state file and each skill's acceptance checklist move the work forward and send it back when a check fails, and ask-cumcm recommends a single skill when you're unsure.
 
 ## 专项 Skill：选题、选模型、单题型、摘要 / Focused skills: problem choice, model choice, one problem type, abstracts
 
@@ -139,10 +139,10 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | mode | contes
 - https://github.com/liufanshan11/cumcm-b-problem-lfs | stars=116 | pushed=2026-08-18 | mode=- | contests=cumcm | skills=-
   - 只做国赛 B 题：机理、几何、统计优先，内置摘要、总括方程组、图表设计和 25–29 页的论文节奏。
   - CUMCM Problem B only: mechanism, geometry and statistics first, with built-in guidance for the abstract, the summary equations, figures and a 25–29 page paper.
-- https://github.com/y3519712124-ui/math-modeling-contest-route-selection | stars=93 | pushed=2026-06-19 | mode=- | contests=cumcm,mcm | skills=-
+- https://github.com/y3519712124-ui/math-modeling-contest-route-selection | stars=92 | pushed=2026-06-19 | mode=- | contests=cumcm,mcm | skills=-
   - 选题和路线选择：逐题比较建模路线、可行性、验证方式和推翻条件，避免一上来就套 TOPSIS、熵权法、LSTM 的同质化方案。
   - Problem and route choice that compares each problem's modeling route, feasibility, validation and what would overturn it, instead of reaching for TOPSIS, entropy weights or LSTM by default.
-- https://github.com/siyunhao2025-beep/math-modeling-to-sci-skill | stars=47 | pushed=2026-12-16 | mode=- | contests=- | skills=-
+- https://github.com/siyunhao2025-beep/math-modeling-to-sci-skill | stars=48 | pushed=2026-12-16 | mode=- | contests=- | skills=-
   - 赛后把建模报告或竞赛论文改造成可投稿的 SCI 论文：重新界定研究问题，补基线和稳健性，核对引用和期刊匹配。
   - After the contest, turns a modeling report or contest paper into a journal submission by reframing the research question, adding baselines and robustness and checking citations and journal fit.
 - https://github.com/DDXYY189/zhengdabei-survey-report-skill | stars=47 | pushed=2026-09-25 | mode=- | contests=other | skills=-
@@ -151,7 +151,7 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | mode | contes
 - https://github.com/yugwl/-MCM-ICM-CUMCM-100-AI-Prompts- | stars=47 | pushed=2025-11-29 | mode=- | contests=mcm,cumcm | skills=- | prompt-collection
   - 100 条数学建模提示词，按比赛流程分成 8 个阶段，任何聊天机器人都能用。
   - 100 prompts for modeling contests in eight stages of the contest, usable in any chatbot.
-- https://github.com/bydtesla1609/cumcm-taste | stars=40 | pushed=2026-08-19 | mode=- | contests=cumcm | skills=-
+- https://github.com/bydtesla1609/cumcm-taste | stars=41 | pushed=2026-08-19 | mode=- | contests=cumcm | skills=-
   - 选模型之前先做事实审查：哪些现实因素会改变结果、哪些能省略、有没有阈值或滞后效应，先出“方法准入报告”再选模型。
   - A reality check before choosing a model: which real factors change the result, which can be dropped and whether thresholds or lags matter, written up before any model is allowed.
 - https://github.com/jjh666888/cumcm-abstract-writing-skill | stars=28 | pushed=2026-08-12 | mode=- | contests=cumcm | skills=-
@@ -170,13 +170,13 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | mode | contes
   - 围绕华为杯训练场景的读题、方案设计、模型适配、章节检查和全文评审 skill；作者说明适合赛前训练、自查和复盘。
   - Skills for Huawei Cup practice covering reading, approach design, model fit, section checks and full reviews; the author positions it for training, self-review and post-contest review.
   - caveat: Check the current year's rules before using it during the contest
-- https://github.com/siyunhao2025-beep/Huaweibei-cool | stars=91 | pushed=2026-09-25 | mode=- | contests=gmcm | skills=2
+- https://github.com/siyunhao2025-beep/Huaweibei-cool | stars=92 | pushed=2026-09-25 | mode=- | contests=gmcm | skills=2
   - 以 2004–2024 年 729 篇华为杯获奖论文为底座：8 大题型原型、51 张方法卡、2022–2025 年 24 道题的赛道档案，LaTeX 和 Word 双链路。
   - Built on 729 Huawei Cup winning papers from 2004–2024: eight problem archetypes, 51 method cards, files on 24 problems from 2022–2025, and both LaTeX and Word output.
 - https://github.com/weibu123/Auto-Modeling-Skill | stars=53 | pushed=2026-09-18 | mode=- | contests=gmcm | skills=-
   - 拆题、数据审计、建模、代码、验证到 LaTeX 交付的可复现工作流，内置 338 篇优秀论文索引和 67 篇深度蒸馏的知识库。
   - A reproducible workflow from decomposition and data audit to models, code, validation and LaTeX, with an index of 338 outstanding papers and a knowledge base distilled from 67 of them.
-- https://github.com/Taron0323/Huawei-Cup-Mathematical-Modeling-Skill | stars=19 | pushed=2026-09-23 | mode=- | contests=gmcm | skills=-
+- https://github.com/Taron0323/Huawei-Cup-Mathematical-Modeling-Skill | stars=18 | pushed=2026-09-23 | mode=- | contests=gmcm | skills=-
   - 华为杯 Codex skill，基于 2024 年数模之星冠亚季军和 10 篇提名论文（共 13 篇）的比较研究，辅助建模取舍、实验验证、论文修改和数模之星答辩准备。
   - A Codex skill for the Huawei Cup built on a comparison of 13 papers from the 2024 Star of Modeling final (the top three and ten nominees), for modeling trade-offs, validation, paper revision and final-round defense prep.
 
@@ -201,7 +201,7 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | mode | contes
 
 ## 论文模板（LaTeX / Typst） / Paper templates (LaTeX and Typst)
 
-- https://github.com/latexstudio/CUMCMThesis | stars=1458 | pushed=2026-08-26 | mode=- | contests=cumcm | skills=-
+- https://github.com/latexstudio/CUMCMThesis | stars=1459 | pushed=2026-08-26 | mode=- | contests=cumcm | skills=-
   - 国赛 LaTeX 论文模板，已适配 2026 年格式。
   - The CUMCM LaTeX template, updated for the 2026 format.
 - https://github.com/latexstudio/GMCMthesis | stars=330 | pushed=2024-09-17 | mode=- | contests=gmcm | skills=-
@@ -228,37 +228,37 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | mode | contes
 - https://github.com/a-kkiri/CUMCM-typst-template | stars=34 | pushed=2025-07-31 | mode=- | contests=cumcm | skills=-
   - 国赛 Typst 模板。
   - A Typst template for CUMCM.
-- https://github.com/jirouvan/GMCM2026-LaTeX | stars=33 | pushed=2026-09-20 | mode=- | contests=gmcm | skills=-
+- https://github.com/jirouvan/GMCM2026-LaTeX | stars=32 | pushed=2026-09-20 | mode=- | contests=gmcm | skills=-
   - 2026 年华为杯 LaTeX 模板，带完整字体和版式配置。
   - Huawei Cup 2026 LaTeX template with full font and layout setup.
 
 ## 教程与资料合集 / Tutorials and study collections
 
-- https://github.com/zhanwen/MathModel | stars=12572 | pushed=2025-09-20 | mode=- | contests=cumcm,mcm,gmcm | skills=-
+- https://github.com/zhanwen/MathModel | stars=12574 | pushed=2025-09-20 | mode=- | contests=cumcm,mcm,gmcm | skills=-
   - 星标最多的数模资料库：优秀论文、算法、LaTeX 模板、算法思维导图、参考书和 MATLAB 教程，本科和研究生赛都有。
   - The most-starred collection: winning papers, algorithms, LaTeX templates, mind maps, books and MATLAB tutorials for undergraduate and graduate contests.
-- https://github.com/personqianduixue/Math_Model | stars=5440 | pushed=2023-12-01 | mode=- | contests=cumcm,mcm,gmcm,other | skills=-
+- https://github.com/personqianduixue/Math_Model | stars=5444 | pushed=2023-12-01 | mode=- | contests=cumcm,mcm,gmcm,other | skills=-
   - 国赛、美赛、华为杯、MathorCup、电工杯等十多个比赛的资料和 LaTeX 模板。
   - Materials and LaTeX templates for a dozen contests, including CUMCM, MCM/ICM, the Huawei Cup, MathorCup and the Electrician's Cup.
-- https://github.com/datawhalechina/intro-mathmodel | stars=968 | pushed=2026-01-16 | mode=- | contests=- | skills=-
+- https://github.com/datawhalechina/intro-mathmodel | stars=967 | pushed=2026-01-16 | mode=- | contests=- | skills=-
   - Datawhale《数学建模导论》，覆盖常用模型与算法的系统教程。
   - Datawhale's Introduction to Mathematical Modeling, a structured course on common models and algorithms.
-- https://github.com/QInzhengk/Math-Model-and-Machine-Learning | stars=663 | pushed=2026-11-05 | mode=- | contests=- | skills=-
+- https://github.com/QInzhengk/Math-Model-and-Machine-Learning | stars=664 | pushed=2026-11-05 | mode=- | contests=- | skills=-
   - 数学建模和机器学习、深度学习、大模型的笔记和资料，持续更新。
   - Notes on modeling, machine learning, deep learning and LLMs, still updated.
 - https://github.com/GuangLun2000/COMAP-MCM-2026 | stars=408 | pushed=2026-01-31 | mode=- | contests=mcm | skills=-
   - 一支美赛队开源的全套材料：论文、MATLAB/Python 代码、作图 PPT 模板、写作与协作笔记和 Word 模板。
   - One MCM team's full kit: their paper, MATLAB/Python code, figure templates, notes on writing and teamwork, and a Word template.
-- https://github.com/HBdingdang/math-model | stars=279 | pushed=2023-09-10 | mode=- | contests=cumcm,mcm,gmcm | skills=-
+- https://github.com/HBdingdang/math-model | stars=278 | pushed=2023-09-10 | mode=- | contests=cumcm,mcm,gmcm | skills=-
   - 美赛、国赛、研赛论文和各类模型方法整理，适合入门和进阶。
   - Papers from MCM/ICM, CUMCM and the graduate contest plus notes on model types, for beginners and beyond.
-- https://github.com/zichuan-liu/WHUT_CUMCM20 | stars=178 | pushed=2022-05-02 | mode=- | contests=cumcm,mcm,other | skills=-
+- https://github.com/zichuan-liu/WHUT_CUMCM20 | stars=179 | pushed=2022-05-02 | mode=- | contests=cumcm,mcm,other | skills=-
   - 武汉理工大学参赛资料：国赛、美赛、数维杯、亚太赛的论文和校内集训材料。
   - Wuhan University of Technology's contest materials: papers from CUMCM, MCM/ICM and other contests plus training notes.
 - https://github.com/zsy0x/math_model | stars=90 | pushed=2026-08-09 | mode=- | contests=cumcm,mcm,other | skills=-
   - 各大比赛历年优秀论文和题目，附 19 个数模比赛的时间表和学习笔记。
   - Outstanding papers and problems from major contests, a calendar of 19 modeling contests and study notes.
-- https://github.com/CQULeaf/MCM-ICM_Study_Resources | stars=61 | pushed=2025-03-12 | mode=- | contests=mcm | skills=-
+- https://github.com/CQULeaf/MCM-ICM_Study_Resources | stars=62 | pushed=2025-03-12 | mode=- | contests=mcm | skills=-
   - 美赛备赛和比赛中用到的全部资料：论文模板、数据处理、绘图技巧和常见模型。
   - Everything one team used for MCM/ICM: paper templates, data handling, plotting tips and common models.
 
@@ -288,31 +288,31 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | mode | contes
 - https://github.com/STL-CC/Mathematical-modeling-algorithm-and-Application | stars=49 | pushed=2026-02-05 | mode=- | contests=- | skills=-
   - 司守奎《数学建模算法与应用》案例的 Python 实现。
   - Python implementations of the cases in Si Shoukui's modeling textbook.
-- https://github.com/FelixYuan-YF/MCM-ICM | stars=37 | pushed=2025-02-21 | mode=- | contests=mcm | skills=-
+- https://github.com/FelixYuan-YF/MCM-ICM | stars=38 | pushed=2025-02-21 | mode=- | contests=mcm | skills=-
   - 美赛常用模型的 Python 实现，附历年 Outstanding 论文。
   - Python implementations of common MCM/ICM models, with past Outstanding papers.
-- https://github.com/zhjx19/mathmodels | stars=? | pushed=? | mode=- | contests=- | skills=-
+- https://github.com/zhjx19/mathmodels | stars=25 | pushed=2026-12-09 | mode=- | contests=- | skills=-
   - 数学建模 R 包，配套机械工业出版社的一本建模算法教材：评价（AHP、熵权、TOPSIS、模糊综合、DEA 等）、灰色和回归预测、时间序列、传染病与种群微分方程、多元统计和数据清洗，结果可导出 Word / LaTeX 三线表，附中文在线手册。
   - An R package for modeling that accompanies a China Machine Press textbook on modeling algorithms: evaluation (AHP, entropy weights, TOPSIS, fuzzy evaluation, DEA and more), grey and regression forecasting, time series, epidemic and population ODEs, multivariate statistics and data cleaning, with Word/LaTeX table export and an online manual in Chinese.
-- https://github.com/liyiliuxingyu/Python-MEM-PD | stars=? | pushed=? | mode=- | contests=- | skills=-
+- https://github.com/liyiliuxingyu/Python-MEM-PD | stars=25 | pushed=2026-12-02 | mode=- | contests=- | skills=-
   - 司守奎《Python 数学实验与建模》的例题程序和数据：20 章 348 个脚本，修正了几处旧示例的错误，用一个启动器按编号运行；CI 在 Windows、Linux、macOS 的 Python 3.12–3.15 上跑例题。
   - Example programs and data for Si Shoukui's textbook Python Mathematical Experiments and Modeling: 348 scripts in 20 chapters, with fixes to several old examples and one launcher to run them by number; CI runs the examples on Python 3.12–3.15 on Windows, Linux and macOS.
 
 ## 真题与获奖论文 / Past problems and winning papers
 
-- https://github.com/dick20/MCM-ICM | stars=2386 | pushed=2025-07-23 | mode=- | contests=mcm | skills=-
+- https://github.com/dick20/MCM-ICM | stars=2387 | pushed=2025-07-23 | mode=- | contests=mcm | skills=-
   - 2004–2020 年美赛 O 奖论文合集。
   - MCM/ICM Outstanding papers from 2004 to 2020.
 - https://github.com/zhenhua-chen1/Postgraduate-Mathematical-Contest-in-Modelling2 | stars=228 | pushed=2026-09-22 | mode=- | contests=gmcm | skills=-
   - 华为杯历年数据分析类题目的代码，作者曾获一等奖。
   - Code for past Huawei Cup data-analysis problems by a first-prize winner.
-- https://github.com/Nahuyiur/2025-MCM-ICM-Problem-C | stars=154 | pushed=2026-09-26 | mode=- | contests=mcm | skills=-
+- https://github.com/Nahuyiur/2025-MCM-ICM-Problem-C | stars=155 | pushed=2026-09-26 | mode=- | contests=mcm | skills=-
   - 2025 年美赛 C 题 Outstanding 队伍的代码和论文。
   - Code and paper from an Outstanding team on 2025 MCM Problem C.
 - https://github.com/LUKEQ420/MCM-ICM-2025-E-Nitrogen-Cycling-Model | stars=110 | pushed=2026-01-17 | mode=- | contests=mcm | skills=-
   - 2025 年美赛 E 题 Finalist：基于 Lotka-Volterra 的氮循环模型。
   - 2025 ICM Problem E Finalist: a Lotka-Volterra model of the nitrogen cycle.
-- https://github.com/JiahaoLiu2005/Mathematical_Contest_in_Modeling | stars=102 | pushed=2026-09-08 | mode=- | contests=cumcm,mcm | skills=-
+- https://github.com/JiahaoLiu2005/Mathematical_Contest_in_Modeling | stars=103 | pushed=2026-09-08 | mode=- | contests=cumcm,mcm | skills=-
   - 国赛和美赛大数据方向赛题的代码、论文模板和比赛经验。
   - Code, templates and lessons for data-heavy CUMCM and MCM/ICM problems.
 - https://github.com/liujiyaoFDU/2021-ICM-D-Outstanding | stars=99 | pushed=2022-02-17 | mode=- | contests=mcm | skills=-
@@ -330,7 +330,7 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | mode | contes
 - https://github.com/yan-fanyu/CUMCM-Paper-And-SourceCode | stars=72 | pushed=2025-06-28 | mode=- | contests=cumcm | skills=-
   - 2010–2024 年国赛论文和源代码。
   - CUMCM papers and source code from 2010 to 2024.
-- https://github.com/linggm3/2023_CUMCM_National-First-Prize | stars=63 | pushed=2025-08-02 | mode=- | contests=cumcm | skills=-
+- https://github.com/linggm3/2023_CUMCM_National-First-Prize | stars=62 | pushed=2025-08-02 | mode=- | contests=cumcm | skills=-
   - 2023 年国赛 A 题定日镜场优化，全国一等奖代码、论文和答辩 PPT。
   - National first prize on CUMCM 2023 Problem A (heliostat field design): code, paper and defense slides.
 - https://github.com/cny123222/CUMCM-2024A-Bench-Dragon | stars=62 | pushed=2025-06-27 | mode=- | contests=cumcm | skills=-
@@ -342,46 +342,46 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | mode | contes
 - https://github.com/alectimison-maker/2026MCM-ICM_C | stars=36 | pushed=2026-05-12 | mode=- | contests=mcm | skills=-
   - 2026 年美赛 C 题 Finalist 的代码和论文，附三天备赛攻略。
   - Code and paper from a 2026 MCM Problem C Finalist, with a three-day prep guide.
-- https://github.com/zenith8366/MCM-ICM-A | stars=? | pushed=? | mode=- | contests=mcm | skills=-
+- https://github.com/zenith8366/MCM-ICM-A | stars=6 | pushed=2026-12-04 | mode=- | contests=mcm | skills=-
   - 只收美赛 A 题：2019–2026 年的题目和 50 篇 O 奖论文，每篇附中文全译，另有历年逐题分析报告和分册的 A 题建模学习指南。
   - MCM Problem A only: the 2019–2026 problems and 50 Outstanding papers, each with a full Chinese translation, plus a year-by-year analysis report and a multi-part study guide for Problem A modeling.
 
 ## 求解器与常用库 / Solvers and libraries
 
-- https://github.com/meta/prophet | stars=20566 | pushed=2026-12-07 | mode=- | contests=- | skills=-
+- https://github.com/meta/prophet | stars=20570 | pushed=2026-12-07 | mode=- | contests=- | skills=-
   - 带季节和节假日效应的时间序列预测。
   - Time-series forecasting with seasonality and holiday effects.
-- https://github.com/networkx/networkx | stars=17479 | pushed=2026-12-18 | mode=- | contests=- | skills=-
+- https://github.com/networkx/networkx | stars=17486 | pushed=2026-12-22 | mode=- | contests=- | skills=-
   - 图与网络分析，最短路、最大流、中心性。
   - Graphs and networks: shortest paths, max flow, centrality.
-- https://github.com/sympy/sympy | stars=15216 | pushed=2026-12-20 | mode=- | contests=- | skills=-
+- https://github.com/sympy/sympy | stars=15229 | pushed=2026-12-23 | mode=- | contests=- | skills=-
   - 符号计算：推公式、解微分方程。
   - Symbolic math for derivations and differential equations.
-- https://github.com/google/or-tools | stars=14701 | pushed=2026-12-19 | mode=- | contests=- | skills=-
+- https://github.com/google/or-tools | stars=14719 | pushed=2026-12-22 | mode=- | contests=- | skills=-
   - Google 运筹工具箱：线性和整数规划、约束规划、车辆路径、排班。
   - Google's OR toolkit for linear and integer programming, constraint programming, routing and scheduling.
-- https://github.com/statsmodels/statsmodels | stars=11831 | pushed=2026-12-21 | mode=- | contests=- | skills=-
+- https://github.com/statsmodels/statsmodels | stars=11833 | pushed=2026-12-23 | mode=- | contests=- | skills=-
   - 回归、时间序列（ARIMA 等）、假设检验。
   - Regression, time series such as ARIMA, and hypothesis tests.
-- https://github.com/sktime/sktime | stars=10144 | pushed=2026-12-20 | mode=- | contests=- | skills=-
+- https://github.com/sktime/sktime | stars=10151 | pushed=2026-12-23 | mode=- | contests=- | skills=-
   - 统一接口的时间序列机器学习框架。
   - A unified framework for machine learning on time series.
-- https://github.com/garrettj403/SciencePlots | stars=9492 | pushed=2026-06-23 | mode=- | contests=- | skills=-
+- https://github.com/garrettj403/SciencePlots | stars=9496 | pushed=2026-06-23 | mode=- | contests=- | skills=-
   - Matplotlib 的论文风格配色和样式。
   - Matplotlib styles for publication-quality figures.
-- https://github.com/guofei9987/scikit-opt | stars=6748 | pushed=2026-03-25 | mode=- | contests=- | skills=-
+- https://github.com/guofei9987/scikit-opt | stars=6746 | pushed=2026-03-25 | mode=- | contests=- | skills=-
   - 遗传、粒子群、模拟退火、蚁群等智能算法，几行代码就能调用。
   - Genetic algorithms, particle swarm, simulated annealing, ant colony and more in a few lines of code.
-- https://github.com/DEAP/deap | stars=6473 | pushed=2026-04-17 | mode=- | contests=- | skills=-
+- https://github.com/DEAP/deap | stars=6474 | pushed=2026-04-17 | mode=- | contests=- | skills=-
   - 灵活的进化算法框架。
   - A flexible evolutionary computation framework.
-- https://github.com/cvxpy/cvxpy | stars=6433 | pushed=2026-12-21 | mode=- | contests=- | skills=-
+- https://github.com/cvxpy/cvxpy | stars=6439 | pushed=2026-12-22 | mode=- | contests=- | skills=-
   - 用 Python 写凸优化问题的建模语言。
   - A Python modeling language for convex optimization.
-- https://github.com/Nixtla/statsforecast | stars=5036 | pushed=2026-12-21 | mode=- | contests=- | skills=-
+- https://github.com/Nixtla/statsforecast | stars=5039 | pushed=2026-12-23 | mode=- | contests=- | skills=-
   - 快速的统计预测模型合集。
   - Fast statistical forecasting models.
-- https://github.com/mesa/mesa | stars=4027 | pushed=2026-12-21 | mode=- | contests=- | skills=-
+- https://github.com/mesa/mesa | stars=4030 | pushed=2026-12-22 | mode=- | contests=- | skills=-
   - 基于智能体（agent-based）的仿真建模。
   - Agent-based modeling and simulation.
 - https://github.com/the-dual-space/pymoo | stars=3025 | pushed=2026-12-20 | mode=- | contests=- | skills=-
@@ -390,7 +390,7 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | mode | contes
 - https://github.com/Pyomo/pyomo | stars=2588 | pushed=2026-12-18 | mode=- | contests=- | skills=-
   - 面向对象的代数建模语言，可接各种求解器。
   - An algebraic modeling language that works with many solvers.
-- https://github.com/coin-or/pulp | stars=2506 | pushed=2026-12-06 | mode=- | contests=- | skills=-
+- https://github.com/coin-or/pulp | stars=2508 | pushed=2026-12-23 | mode=- | contests=- | skills=-
   - 简单易用的 Python 线性规划库。
   - A simple Python library for linear programming.
 - https://github.com/jump-dev/JuMP.jl | stars=2500 | pushed=2026-12-21 | mode=- | contests=- | skills=-
@@ -399,13 +399,13 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | mode | contes
 - https://github.com/geatpy-dev/geatpy | stars=2119 | pushed=2026-02-05 | mode=- | contests=- | skills=-
   - 高性能进化算法工具箱和框架。
   - A high-performance evolutionary algorithm toolbox and framework.
-- https://github.com/ERGO-Code/HiGHS | stars=2018 | pushed=2026-12-18 | mode=- | contests=- | skills=-
+- https://github.com/ERGO-Code/HiGHS | stars=2022 | pushed=2026-12-23 | mode=- | contests=- | skills=-
   - 高性能开源线性 / 混合整数规划求解器。
   - A fast open-source LP and MIP solver.
 - https://github.com/SALib/SALib | stars=1042 | pushed=2026-12-16 | mode=- | contests=- | skills=-
   - 敏感性分析：Sobol、Morris、FAST 等，论文里的“模型检验”常用。
   - Sensitivity analysis with Sobol, Morris, FAST and more, often used in the model-testing section.
-- https://github.com/scipopt/PySCIPOpt | stars=1004 | pushed=2026-12-19 | mode=- | contests=- | skills=-
+- https://github.com/scipopt/PySCIPOpt | stars=1006 | pushed=2026-12-22 | mode=- | contests=- | skills=-
   - SCIP 求解器的 Python 接口。
   - Python interface to the SCIP solver.
 - https://github.com/SDXorg/pysd | stars=469 | pushed=2026-12-02 | mode=- | contests=- | skills=-
@@ -420,16 +420,16 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | mode | contes
 - https://github.com/teshnizi/OptiMUS | stars=317 | pushed=2026-11-27 | mode=- | contests=- | skills=-
   - OptiMUS：大模型加 MIP 求解器自动完成优化建模。
   - OptiMUS: LLMs plus MIP solvers that formulate and solve optimization problems.
-- https://github.com/Cardinal-Operations/ORLM | stars=286 | pushed=2025-09-18 | mode=- | contests=- | skills=-
+- https://github.com/Cardinal-Operations/ORLM | stars=285 | pushed=2025-09-18 | mode=- | contests=- | skills=-
   - ORLM：训练专门做优化建模的大模型。
   - ORLM: training LLMs for optimization modeling.
-- https://github.com/NineAbyss/OR-License | stars=204 | pushed=2026-12-14 | mode=- | contests=- | skills=-
+- https://github.com/NineAbyss/OR-License | stars=204 | pushed=2026-12-22 | mode=- | contests=- | skills=-
   - 评测大模型 Agent 能否在没有专家预先改写问题的情况下完成运筹优化工作。
   - Tests whether LLM agents can do an OR practitioner's job without an expert reformulating the problem first.
 - https://github.com/bwz96sco/or_llm_agent | stars=110 | pushed=2026-09-30 | mode=- | contests=- | skills=-
   - OR-LLM-Agent：自动完成运筹优化问题的建模和求解。
   - OR-LLM-Agent automates modeling and solving of OR problems.
-- https://github.com/li-group/OptiChat | stars=74 | pushed=2026-12-15 | mode=- | contests=- | skills=-
+- https://github.com/li-group/OptiChat | stars=75 | pushed=2026-12-15 | mode=- | contests=- | skills=-
   - 用大模型解释优化模型的结果。
   - Explains optimization models with LLMs.
 - https://github.com/Cardinal-Operations/SIRL | stars=70 | pushed=2026-04-15 | mode=- | contests=- | skills=-
