@@ -15,7 +15,7 @@ This list sorts the projects that work and are still maintained by what they do,
 > [!IMPORTANT]
 > Rules change from year to year, so check the current year's official notice. The CUMCM link points to the official contest site; the Huawei Cup link points to a copy reposted by a university graduate school.
 
-In November 2026 the CUMCM committee published [a notice about contest papers with high similarity](https://www.mcm.edu.cn/html_cn/node/74c9193dcdfd44d026d2c3bf5f93695c.html); the details are in its attachments. When many teams use the same popular skill or the same prompts, ideas and wording tend to converge, which is one reason this list labels human-in-the-loop tools: keep the key decisions your own.
+In November 2026 the CUMCM committee published [a notice about contest papers with high similarity](https://www.mcm.edu.cn/html_cn/node/74c9193dcdfd44d026d2c3bf5f93695c.html); the details are in its attachments. In December, [CUMCM Newsletter 2026 No. 2](https://www.mcm.edu.cn/html_cn/node/9b36ac96049f15ac1b1b2d0111d544a3.html) (in Chinese) reported that the Zhejiang region found AI-use violations in 161 papers, all of which were kept out of national-award nominations and downgraded; the committee's work summary says the AI rules will be applied in a revised version in 2027. When many teams use the same popular skill or the same prompts, ideas and wording tend to converge, which is one reason this list labels human-in-the-loop tools: keep the key decisions your own.
 
 <!-- section:pick -->
 ## Where to start

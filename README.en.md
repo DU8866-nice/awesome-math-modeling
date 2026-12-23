@@ -14,7 +14,7 @@ This list sorts the projects that work and are still maintained by what they do,
 
 130 projects · data refreshed 2026-12-21
 
-**MCM/ICM 2027 runs January 28 – February 1, 2027 (EST): 38 days to go.** Check dates on the [COMAP contest site](https://www.contest.comap.com/undergraduate/contests/mcm/).
+**MCM/ICM 2027 runs January 28 – February 1, 2027 (EST): 36 days to go.** Check dates on the [COMAP contest site](https://www.contest.comap.com/undergraduate/contests/mcm/).
 
 ## Contents
 
@@ -48,7 +48,7 @@ This list sorts the projects that work and are still maintained by what they do,
 > [!IMPORTANT]
 > Rules change from year to year, so check the current year's official notice. The CUMCM link points to the official contest site; the Huawei Cup link points to a copy reposted by a university graduate school.
 
-In November 2026 the CUMCM committee published [a notice about contest papers with high similarity](https://www.mcm.edu.cn/html_cn/node/74c9193dcdfd44d026d2c3bf5f93695c.html); the details are in its attachments. When many teams use the same popular skill or the same prompts, ideas and wording tend to converge, which is one reason this list labels human-in-the-loop tools: keep the key decisions your own.
+In November 2026 the CUMCM committee published [a notice about contest papers with high similarity](https://www.mcm.edu.cn/html_cn/node/74c9193dcdfd44d026d2c3bf5f93695c.html); the details are in its attachments. In December, [CUMCM Newsletter 2026 No. 2](https://www.mcm.edu.cn/html_cn/node/9b36ac96049f15ac1b1b2d0111d544a3.html) (in Chinese) reported that the Zhejiang region found AI-use violations in 161 papers, all of which were kept out of national-award nominations and downgraded; the committee's work summary says the AI rules will be applied in a revised version in 2027. When many teams use the same popular skill or the same prompts, ideas and wording tend to converge, which is one reason this list labels human-in-the-loop tools: keep the key decisions your own.
 
 <a id="pick"></a>
 ## Where to start
@@ -100,7 +100,7 @@ Skill packs for coding agents that cover the whole contest, from reading the pro
 - **[xuec699-sudo/math-modeling-skills](https://github.com/xuec699-sudo/math-modeling-skills)** · ★ 251 · 🚀<br>Autopilot and manual modes, six-factor problem choice, a model dependency graph, a five-reviewer panel and an integrity gate, with every number in the paper traceable to script output.<br><sub>updated 2026-12 · CUMCM · MCM/ICM · Other contests</sub><br><sub>💡 Can switch to a manual-checkpoint mode</sub>
 - **[modeling-workbench](https://github.com/Lucasuiii/modeling-workbench)** · ★ 188 · 🤝<br>A seven-stage workflow that trial-runs candidate models before choosing, links every number to code and data and flags stale evidence after code changes; you review three checkpoints, and it delivers Chinese and English LaTeX/PDF.<br><sub>updated 2026-11 · 3 skills · MIT</sub>
 - **[Enhanced-mathmodel-Codex-skills](https://github.com/xzwwwwww/Enhanced-mathmodel-Codex-skills)** · ★ 116 · 🚀<br>A global Codex skill suite that goes from the problem to a model plan, experiment templates, paper sections, a Word file and a final QA report.<br><sub>updated 2026-05 · 9 skills</sub>
-- **[MathModeling-Skills-Arsenal](https://github.com/cjh-solver/MathModeling-Skills-Arsenal)** · ★ 114 · 🤝 🆕<br>Mathematical Modeling Skills Arsenal: 35 skills, some of them third-party, plus a local workbench for problem reading, model choice, data analysis, figures and a LaTeX paper project; it drafts one chapter at a time and waits for your approval instead of producing a finished paper.<br><sub>updated 2026-11 · CUMCM · MCM/ICM · Other contests · 35 skills · Apache-2.0</sub><br><sub>💡 The author marks the orchestrator as a development snapshot</sub>
+- **[MathModeling-Skills-Arsenal](https://github.com/cjh-solver/MathModeling-Skills-Arsenal)** · ★ 114 · 🤝<br>Mathematical Modeling Skills Arsenal: 35 skills, some of them third-party, plus a local workbench for problem reading, model choice, data analysis, figures and a LaTeX paper project; it drafts one chapter at a time and waits for your approval instead of producing a finished paper.<br><sub>updated 2026-11 · CUMCM · MCM/ICM · Other contests · 35 skills · Apache-2.0</sub><br><sub>💡 The author marks the orchestrator as a development snapshot</sub>
 - **[Math-model-skills](https://github.com/WuXinbo-bo/Math-model-skills)** · ★ 113<br>Meta-model-agent, a resumable workflow from data audit and modeling to real computation, validation, figures, paper and submission checks, built around reproducible results and consistent evidence.<br><sub>updated 2026-09 · CUMCM · MCM/ICM · Other contests · 9 skills · MIT</sub>
 - **[MathModelRun](https://github.com/chengyike20110519-create/MathModelRun)** · ★ 106<br>An evidence-driven ten-stage system with reproducible experiments, frozen results, rendered papers and an independent audit, for CUMCM, MCM/ICM and HiMCM.<br><sub>updated 2026-10 · CUMCM · MCM/ICM · Other contests · 3 skills · MIT</sub>
 - **[MathModel-Copilot](https://github.com/Odyphus/MathModel-Copilot)** · ★ 78<br>A modeling assistant and skill for CUMCM and MCM/ICM: problem reading, model comparison, running Python, result checks, paper help and teamwork.<br><sub>updated 2026-10 · CUMCM · MCM/ICM · 3 skills · MIT</sub>

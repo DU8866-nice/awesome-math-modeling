@@ -14,7 +14,7 @@ AI 正在改变数学建模比赛。过去半年，GitHub 上名称或描述含�
 
 收录 130 个项目 · 数据更新于 2026-12-21
 
-**2027 美赛（MCM/ICM）：2027 年 1 月 28 日至 2 月 1 日（美东时间），距开赛还有 38 天。** 赛期以 [COMAP 官网](https://www.contest.comap.com/undergraduate/contests/mcm/) 为准。
+**2027 美赛（MCM/ICM）：2027 年 1 月 28 日至 2 月 1 日（美东时间），距开赛还有 36 天。** 赛期以 [COMAP 官网](https://www.contest.comap.com/undergraduate/contests/mcm/) 为准。
 
 ## 目录
 
@@ -48,7 +48,7 @@ AI 正在改变数学建模比赛。过去半年，GitHub 上名称或描述含�
 > [!IMPORTANT]
 > 规定每年可能调整，赛前以当届官方通知为准。国赛规定链接的是竞赛官网原文，华为杯规定链接的是高校研究生院转发的原文。
 
-2026 年 11 月，国赛组委会发布了[部分参赛作品相似度较高的通报](https://www.mcm.edu.cn/html_cn/node/74c9193dcdfd44d026d2c3bf5f93695c.html)，具体情况见通报附件。很多队伍用同一个热门 skill 或同一套提示词时，思路和行文容易趋同，这也是本清单把“人机协作”类工具标出来的原因：关键判断留给自己。
+2026 年 11 月，国赛组委会发布了[部分参赛作品相似度较高的通报](https://www.mcm.edu.cn/html_cn/node/74c9193dcdfd44d026d2c3bf5f93695c.html)，具体情况见通报附件。12 月发布的[《全国大学生数学建模竞赛通讯》2026 年第 2 期](https://www.mcm.edu.cn/html_cn/node/9b36ac96049f15ac1b1b2d0111d544a3.html)中，浙江赛区报告有 161 篇论文在 AI 使用上违规，一律不推荐国家奖并降级处理；组委会工作总结提到，2027 年的 AI 工具使用规定将按修订后的版本实施。很多队伍用同一个热门 skill 或同一套提示词时，思路和行文容易趋同，这也是本清单把“人机协作”类工具标出来的原因：关键判断留给自己。
 
 <a id="pick"></a>
 ## 怎么挑
@@ -100,7 +100,7 @@ AI 正在改变数学建模比赛。过去半年，GitHub 上名称或描述含�
 - **[xuec699-sudo/math-modeling-skills](https://github.com/xuec699-sudo/math-modeling-skills)** · ★ 251 · 🚀<br>全自动和人工把关两种模式，六维选题评估、模型依赖图、五人评审团和学术诚信检查，论文里每个数字都能追溯到脚本输出。<br><sub>更新于 2026-12 · 国赛 · 美赛 · 其他赛事</sub><br><sub>💡 可切换为人工检查点模式</sub>
 - **[modeling-workbench](https://github.com/Lucasuiii/modeling-workbench)** · ★ 188 · 🤝<br>七阶段工作流：候选模型先试算再定，论文数值关联代码和数据，代码改了能发现旧证据失效；三个关键节点由你审阅，交付中英文 LaTeX/PDF。<br><sub>更新于 2026-11 · 3 个 skill · MIT</sub>
 - **[Enhanced-mathmodel-Codex-skills](https://github.com/xzwwwwww/Enhanced-mathmodel-Codex-skills)** · ★ 116 · 🚀<br>Codex 全局 skill 套件，从题面推进到模型路线、实验模板、论文分块、Word 文档和最终质量报告。<br><sub>更新于 2026-05 · 9 个 skill</sub>
-- **[MathModeling-Skills-Arsenal](https://github.com/cjh-solver/MathModeling-Skills-Arsenal)** · ★ 114 · 🤝 🆕<br>数模军械库：35 个 skill（含部分第三方 skill）加本地工作台，覆盖读题、选模型、数据分析、科研绘图到 LaTeX 论文工程；论文一次交一章，经你批准再写下一章，不直接生成最终论文。<br><sub>更新于 2026-11 · 国赛 · 美赛 · 其他赛事 · 35 个 skill · Apache-2.0</sub><br><sub>💡 作者标注主控仍是开发快照</sub>
+- **[MathModeling-Skills-Arsenal](https://github.com/cjh-solver/MathModeling-Skills-Arsenal)** · ★ 114 · 🤝<br>数模军械库：35 个 skill（含部分第三方 skill）加本地工作台，覆盖读题、选模型、数据分析、科研绘图到 LaTeX 论文工程；论文一次交一章，经你批准再写下一章，不直接生成最终论文。<br><sub>更新于 2026-11 · 国赛 · 美赛 · 其他赛事 · 35 个 skill · Apache-2.0</sub><br><sub>💡 作者标注主控仍是开发快照</sub>
 - **[Math-model-skills](https://github.com/WuXinbo-bo/Math-model-skills)** · ★ 113<br>Meta-model-agent：数据审计、建模、真实计算、验证、可视化、论文到提交验收的可恢复工作流，强调结果可复现、证据一致。<br><sub>更新于 2026-09 · 国赛 · 美赛 · 其他赛事 · 9 个 skill · MIT</sub>
 - **[MathModelRun](https://github.com/chengyike20110519-create/MathModelRun)** · ★ 106<br>证据驱动的十阶段执行系统：复现实验、冻结结果、渲染论文、独立审计，适用国赛、美赛和 HiMCM。<br><sub>更新于 2026-10 · 国赛 · 美赛 · 其他赛事 · 3 个 skill · MIT</sub>
 - **[MathModel-Copilot](https://github.com/Odyphus/MathModel-Copilot)** · ★ 78<br>面向国赛、美赛的建模助手和 skill：审题、模型比较、运行 Python、结果核验、论文辅助和团队协作。<br><sub>更新于 2026-10 · 国赛 · 美赛 · 3 个 skill · MIT</sub>
