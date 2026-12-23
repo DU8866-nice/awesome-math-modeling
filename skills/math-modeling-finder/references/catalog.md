@@ -121,6 +121,9 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | mode | contes
 - https://github.com/ai-lcs/math-modeling.skill | stars=8 | pushed=2026-11-18 | mode=- | contests=- | skills=2
   - 从选题、数据审计、建模验证、制图到论文和提交终审的 skill，可以只做其中一段；重视样本外验证和数据泄漏，附数据画像、表格比对、图表检查和占位符扫描脚本，另带一个 Word 排版 skill。
   - A skill covering problem choice, data audits, model validation, figures, the paper and a final submission audit, usable one step at a time; it stresses out-of-sample validation and data leakage, ships scripts for data profiling, table diffs, figure checks and placeholder scans, and adds a separate Word formatting skill.
+- https://github.com/NemoArce2007/cumcm-skills | stars=? | pushed=? | mode=- | contests=cumcm | skills=17
+  - 国赛 skill 包：17 个技能分管读题、选模型、数据与代码、检验出图、写论文、按评委标准复查和 AI 声明，靠状态文件和各自的验收清单推进，没过验收就退回去改；不知道用哪个时，ask-cumcm 只推荐一个。
+  - A CUMCM skill pack of 17 skills for problem reading, model choice, data and code, validation and figures, the paper, a judge-style review and the AI statement; a state file and each skill's acceptance checklist move the work forward and send it back when a check fails, and ask-cumcm recommends a single skill when you're unsure.
 
 ## 专项 Skill：选题、选模型、单题型、摘要 / Focused skills: problem choice, model choice, one problem type, abstracts
 
@@ -288,6 +291,12 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | mode | contes
 - https://github.com/FelixYuan-YF/MCM-ICM | stars=37 | pushed=2025-02-21 | mode=- | contests=mcm | skills=-
   - 美赛常用模型的 Python 实现，附历年 Outstanding 论文。
   - Python implementations of common MCM/ICM models, with past Outstanding papers.
+- https://github.com/zhjx19/mathmodels | stars=? | pushed=? | mode=- | contests=- | skills=-
+  - 数学建模 R 包，配套机械工业出版社的一本建模算法教材：评价（AHP、熵权、TOPSIS、模糊综合、DEA 等）、灰色和回归预测、时间序列、传染病与种群微分方程、多元统计和数据清洗，结果可导出 Word / LaTeX 三线表，附中文在线手册。
+  - An R package for modeling that accompanies a China Machine Press textbook on modeling algorithms: evaluation (AHP, entropy weights, TOPSIS, fuzzy evaluation, DEA and more), grey and regression forecasting, time series, epidemic and population ODEs, multivariate statistics and data cleaning, with Word/LaTeX table export and an online manual in Chinese.
+- https://github.com/liyiliuxingyu/Python-MEM-PD | stars=? | pushed=? | mode=- | contests=- | skills=-
+  - 司守奎《Python 数学实验与建模》的例题程序和数据：20 章 348 个脚本，修正了几处旧示例的错误，用一个启动器按编号运行；CI 在 Windows、Linux、macOS 的 Python 3.12–3.15 上跑例题。
+  - Example programs and data for Si Shoukui's textbook Python Mathematical Experiments and Modeling: 348 scripts in 20 chapters, with fixes to several old examples and one launcher to run them by number; CI runs the examples on Python 3.12–3.15 on Windows, Linux and macOS.
 
 ## 真题与获奖论文 / Past problems and winning papers
 
@@ -333,6 +342,9 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | mode | contes
 - https://github.com/alectimison-maker/2026MCM-ICM_C | stars=36 | pushed=2026-05-12 | mode=- | contests=mcm | skills=-
   - 2026 年美赛 C 题 Finalist 的代码和论文，附三天备赛攻略。
   - Code and paper from a 2026 MCM Problem C Finalist, with a three-day prep guide.
+- https://github.com/zenith8366/MCM-ICM-A | stars=? | pushed=? | mode=- | contests=mcm | skills=-
+  - 只收美赛 A 题：2019–2026 年的题目和 50 篇 O 奖论文，每篇附中文全译，另有历年逐题分析报告和分册的 A 题建模学习指南。
+  - MCM Problem A only: the 2019–2026 problems and 50 Outstanding papers, each with a full Chinese translation, plus a year-by-year analysis report and a multi-part study guide for Problem A modeling.
 
 ## 求解器与常用库 / Solvers and libraries
 

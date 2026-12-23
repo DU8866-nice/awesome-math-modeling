@@ -12,7 +12,7 @@ AI is changing modeling contests. In the last six months alone, more than 1,600 
 
 This list sorts the projects that work and are still maintained by what they do, and puts the contest rules first so you know the limits before you start.
 
-130 projects · data refreshed 2026-12-21
+134 projects · data refreshed 2026-12-21
 
 **MCM/ICM 2027 runs January 28 – February 1, 2027 (EST): 36 days to go.** Check dates on the [COMAP contest site](https://www.contest.comap.com/undergraduate/contests/mcm/).
 
@@ -21,14 +21,14 @@ This list sorts the projects that work and are still maintained by what they do,
 - [Read the rules first: AI use in contests](#rules)
 - [Where to start](#pick)
 - [End-to-end agent apps](#cat-agents) (8)
-- [Full-workflow skills (Claude Code, Codex and others)](#cat-skills) (29)
+- [Full-workflow skills (Claude Code, Codex and others)](#cat-skills) (30)
 - [Focused skills: problem choice, model choice, one problem type, abstracts](#cat-focused) (12)
 - [For the graduate contest (Huawei Cup)](#cat-gmcm) (4)
 - [Paper review, self-checks and AI-use statements](#cat-review) (5)
 - [Paper templates (LaTeX and Typst)](#cat-templates) (10)
 - [Tutorials and study collections](#cat-learning) (9)
-- [Algorithms and code](#cat-algorithms) (9)
-- [Past problems and winning papers](#cat-papers) (14)
+- [Algorithms and code](#cat-algorithms) (11)
+- [Past problems and winning papers](#cat-papers) (15)
 - [Solvers and libraries](#cat-solvers) (22)
 - [Research: LLMs for modeling and optimization](#cat-research) (8)
 - [FAQ](#faq)
@@ -119,6 +119,7 @@ Skill packs for coding agents that cover the whole contest, from reading the pro
 - **[Escap1ng/math-modeling-skill](https://github.com/Escap1ng/math-modeling-skill)** · ★ 24 · 🚀<br>A single-file skill (one SKILL.md) with eight stages from environment checks, problem analysis and algorithm choice to code and a paper in both PDF and Word, reworking until its self-score reaches 85; it can also just advise on algorithms, code one question or polish a draft. Follows CUMCM rules by default.<br><sub>updated 2026-12 · CUMCM · MCM/ICM · Huawei Cup · Other contests · 1 skills · MIT</sub>
 - **[mathmodel_workflow](https://github.com/smallpinksquare/mathmodel_workflow)** · ★ 9 · 🤝<br>A collaborative CUMCM and MCM/ICM workflow with one coordinator, eight supporting skills and three read-only reviewers, a fixed summary per sub-question and a LaTeX hand-off draft; runs on Codex, Claude Code and OpenCode, and leaves problem judgment and key trade-offs to you.<br><sub>updated 2026-09 · CUMCM · MCM/ICM · 9 skills · MIT</sub>
 - **[math-modeling.skill](https://github.com/ai-lcs/math-modeling.skill)** · ★ 8<br>A skill covering problem choice, data audits, model validation, figures, the paper and a final submission audit, usable one step at a time; it stresses out-of-sample validation and data leakage, ships scripts for data profiling, table diffs, figure checks and placeholder scans, and adds a separate Word formatting skill.<br><sub>updated 2026-11 · 2 skills · MIT</sub>
+- **[cumcm-skills](https://github.com/NemoArce2007/cumcm-skills)** · ★ -<br>A CUMCM skill pack of 17 skills for problem reading, model choice, data and code, validation and figures, the paper, a judge-style review and the AI statement; a state file and each skill's acceptance checklist move the work forward and send it back when a check fails, and ask-cumcm recommends a single skill when you're unsure.<br><sub>CUMCM · 17 skills</sub>
 
 <a id="cat-focused"></a>
 ## Focused skills: problem choice, model choice, one problem type, abstracts
@@ -204,6 +205,8 @@ Ready implementations of common models; adapting them beats writing from scratch
 - **[mathmodeling](https://github.com/Koorye/mathmodeling)** · ★ 92<br>Python code for regression, classification, difference equations, clustering, time series and factor analysis.<br><sub>updated 2024-04 · GPL-2.0</sub>
 - **[Mathematical-modeling-algorithm-and-Application](https://github.com/STL-CC/Mathematical-modeling-algorithm-and-Application)** · ★ 49<br>Python implementations of the cases in Si Shoukui's modeling textbook.<br><sub>updated 2026-02</sub>
 - **[FelixYuan-YF/MCM-ICM](https://github.com/FelixYuan-YF/MCM-ICM)** · ★ 37<br>Python implementations of common MCM/ICM models, with past Outstanding papers.<br><sub>updated 2025-02 · MCM/ICM · MIT</sub>
+- **[mathmodels](https://github.com/zhjx19/mathmodels)** · ★ -<br>An R package for modeling that accompanies a China Machine Press textbook on modeling algorithms: evaluation (AHP, entropy weights, TOPSIS, fuzzy evaluation, DEA and more), grey and regression forecasting, time series, epidemic and population ODEs, multivariate statistics and data cleaning, with Word/LaTeX table export and an online manual in Chinese.
+- **[Python-MEM-PD](https://github.com/liyiliuxingyu/Python-MEM-PD)** · ★ -<br>Example programs and data for Si Shoukui's textbook Python Mathematical Experiments and Modeling: 348 scripts in 20 chapters, with fixes to several old examples and one launcher to run them by number; CI runs the examples on Python 3.12–3.15 on Windows, Linux and macOS.
 
 <a id="cat-papers"></a>
 ## Past problems and winning papers
@@ -224,6 +227,7 @@ Reading winning papers is one of the fastest ways to learn. Cite them; do not co
 - **[CUMCM-2024A-Bench-Dragon](https://github.com/cny123222/CUMCM-2024A-Bench-Dragon)** · ★ 62<br>National first prize on CUMCM 2024 Problem A.<br><sub>updated 2025-06 · CUMCM · MIT</sub>
 - **[2019GMCM](https://github.com/qssxbhxy/2019GMCM)** · ★ 62<br>Top paper and code for 2019 Huawei Cup Problem F.<br><sub>updated 2019-12 · Huawei Cup · MPL-2.0</sub>
 - **[2026MCM-ICM_C](https://github.com/alectimison-maker/2026MCM-ICM_C)** · ★ 36<br>Code and paper from a 2026 MCM Problem C Finalist, with a three-day prep guide.<br><sub>updated 2026-05 · MCM/ICM · MIT</sub>
+- **[MCM-ICM-A](https://github.com/zenith8366/MCM-ICM-A)** · ★ -<br>MCM Problem A only: the 2019–2026 problems and 50 Outstanding papers, each with a full Chinese translation, plus a year-by-year analysis report and a multi-part study guide for Problem A modeling.<br><sub>MCM/ICM</sub>
 
 <a id="cat-solvers"></a>
 ## Solvers and libraries

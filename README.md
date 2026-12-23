@@ -12,7 +12,7 @@ AI 正在改变数学建模比赛。过去半年，GitHub 上名称或描述含�
 
 这份清单把能用、仍在维护的项目按用途整理好，并把各赛事的 AI 规定放在最前面，用之前先弄清楚边界。
 
-收录 130 个项目 · 数据更新于 2026-12-21
+收录 134 个项目 · 数据更新于 2026-12-21
 
 **2027 美赛（MCM/ICM）：2027 年 1 月 28 日至 2 月 1 日（美东时间），距开赛还有 36 天。** 赛期以 [COMAP 官网](https://www.contest.comap.com/undergraduate/contests/mcm/) 为准。
 
@@ -21,14 +21,14 @@ AI 正在改变数学建模比赛。过去半年，GitHub 上名称或描述含�
 - [先看规则：比赛允许怎么用 AI](#rules)
 - [怎么挑](#pick)
 - [全流程 Agent 应用](#cat-agents)（8）
-- [全流程 Skill（Claude Code / Codex 等）](#cat-skills)（29）
+- [全流程 Skill（Claude Code / Codex 等）](#cat-skills)（30）
 - [专项 Skill：选题、选模型、单题型、摘要](#cat-focused)（12）
 - [研究生赛（华为杯）专用](#cat-gmcm)（4）
 - [论文评审、自查与 AI 使用说明](#cat-review)（5）
 - [论文模板（LaTeX / Typst）](#cat-templates)（10）
 - [教程与资料合集](#cat-learning)（9）
-- [算法与代码库](#cat-algorithms)（9）
-- [真题与获奖论文](#cat-papers)（14）
+- [算法与代码库](#cat-algorithms)（11）
+- [真题与获奖论文](#cat-papers)（15）
 - [求解器与常用库](#cat-solvers)（22）
 - [研究：大模型做数学建模和运筹优化](#cat-research)（8）
 - [常见问题](#faq)
@@ -119,6 +119,7 @@ AI 正在改变数学建模比赛。过去半年，GitHub 上名称或描述含�
 - **[Escap1ng/math-modeling-skill](https://github.com/Escap1ng/math-modeling-skill)** · ★ 24 · 🚀<br>单文件 skill（一份 SKILL.md）：八个阶段从环境检查、读题、选算法、写代码一直到出 PDF 和 Word 两版论文，自评不到 85 分就返工；也可以只做算法咨询、单问代码或润色。默认按国赛规范。<br><sub>更新于 2026-12 · 国赛 · 美赛 · 华为杯 · 其他赛事 · 1 个 skill · MIT</sub>
 - **[mathmodel_workflow](https://github.com/smallpinksquare/mathmodel_workflow)** · ★ 9 · 🤝<br>国赛、美赛协作工作流：1 个总协调加 8 个配套 skill 和 3 个只读审查角色，每个小问固定一份总结，从建模、实现验证一直到 LaTeX 交接稿；支持 Codex、Claude Code、OpenCode，问题判断和关键取舍由你负责。<br><sub>更新于 2026-09 · 国赛 · 美赛 · 9 个 skill · MIT</sub>
 - **[math-modeling.skill](https://github.com/ai-lcs/math-modeling.skill)** · ★ 8<br>从选题、数据审计、建模验证、制图到论文和提交终审的 skill，可以只做其中一段；重视样本外验证和数据泄漏，附数据画像、表格比对、图表检查和占位符扫描脚本，另带一个 Word 排版 skill。<br><sub>更新于 2026-11 · 2 个 skill · MIT</sub>
+- **[cumcm-skills](https://github.com/NemoArce2007/cumcm-skills)** · ★ -<br>国赛 skill 包：17 个技能分管读题、选模型、数据与代码、检验出图、写论文、按评委标准复查和 AI 声明，靠状态文件和各自的验收清单推进，没过验收就退回去改；不知道用哪个时，ask-cumcm 只推荐一个。<br><sub>国赛 · 17 个 skill</sub>
 
 <a id="cat-focused"></a>
 ## 专项 Skill：选题、选模型、单题型、摘要
@@ -204,6 +205,8 @@ AI 正在改变数学建模比赛。过去半年，GitHub 上名称或描述含�
 - **[mathmodeling](https://github.com/Koorye/mathmodeling)** · ★ 92<br>回归、分类、差分、聚类、时间序列、因子分析等方法的 Python 代码。<br><sub>更新于 2024-04 · GPL-2.0</sub>
 - **[Mathematical-modeling-algorithm-and-Application](https://github.com/STL-CC/Mathematical-modeling-algorithm-and-Application)** · ★ 49<br>司守奎《数学建模算法与应用》案例的 Python 实现。<br><sub>更新于 2026-02</sub>
 - **[FelixYuan-YF/MCM-ICM](https://github.com/FelixYuan-YF/MCM-ICM)** · ★ 37<br>美赛常用模型的 Python 实现，附历年 Outstanding 论文。<br><sub>更新于 2025-02 · 美赛 · MIT</sub>
+- **[mathmodels](https://github.com/zhjx19/mathmodels)** · ★ -<br>数学建模 R 包，配套机械工业出版社的一本建模算法教材：评价（AHP、熵权、TOPSIS、模糊综合、DEA 等）、灰色和回归预测、时间序列、传染病与种群微分方程、多元统计和数据清洗，结果可导出 Word / LaTeX 三线表，附中文在线手册。
+- **[Python-MEM-PD](https://github.com/liyiliuxingyu/Python-MEM-PD)** · ★ -<br>司守奎《Python 数学实验与建模》的例题程序和数据：20 章 348 个脚本，修正了几处旧示例的错误，用一个启动器按编号运行；CI 在 Windows、Linux、macOS 的 Python 3.12–3.15 上跑例题。
 
 <a id="cat-papers"></a>
 ## 真题与获奖论文
@@ -224,6 +227,7 @@ AI 正在改变数学建模比赛。过去半年，GitHub 上名称或描述含�
 - **[CUMCM-2024A-Bench-Dragon](https://github.com/cny123222/CUMCM-2024A-Bench-Dragon)** · ★ 62<br>2024 年国赛 A 题“板凳龙”，全国一等奖。<br><sub>更新于 2025-06 · 国赛 · MIT</sub>
 - **[2019GMCM](https://github.com/qssxbhxy/2019GMCM)** · ★ 62<br>2019 年华为杯 F 题第一名论文和代码。<br><sub>更新于 2019-12 · 华为杯 · MPL-2.0</sub>
 - **[2026MCM-ICM_C](https://github.com/alectimison-maker/2026MCM-ICM_C)** · ★ 36<br>2026 年美赛 C 题 Finalist 的代码和论文，附三天备赛攻略。<br><sub>更新于 2026-05 · 美赛 · MIT</sub>
+- **[MCM-ICM-A](https://github.com/zenith8366/MCM-ICM-A)** · ★ -<br>只收美赛 A 题：2019–2026 年的题目和 50 篇 O 奖论文，每篇附中文全译，另有历年逐题分析报告和分册的 A 题建模学习指南。<br><sub>美赛</sub>
 
 <a id="cat-solvers"></a>
 ## 求解器与常用库
